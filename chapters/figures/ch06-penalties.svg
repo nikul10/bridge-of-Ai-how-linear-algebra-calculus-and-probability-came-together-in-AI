@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-labelledby="title description">
+  <title id="title">Penalties for a single residual from minus three to three</title>
+  <desc id="description">Residual means actual minus predicted. The squared error is a parabola reaching 9 at both ends. The absolute error forms a V reaching 3. The Huber penalty equals half the squared error between minus 1 and 1. At the two marked joins, the penalty is 0.5. The outer portions are straight lines rising to 2.5 at either end.</desc>
+  <rect width="1000" height="480" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif">
+    <text x="6" y="32" text-anchor="start" font-size="26" fill="#142e45" font-weight="bold">Penalty for one row</text>
+    <path d="M655 14l10 10 -10 10 -10 -10z" fill="#006963" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="675" y="32" text-anchor="start" font-size="22" fill="#006963" font-weight="bold">Huber joins at −1 and 1</text>
+    <path d="M6 51H990" stroke="#d6e0e5" stroke-width="1.8" fill="none"/>
+    <!-- Squared error. 42 pixels per residual unit. -->
+    <text x="179" y="88" text-anchor="middle" font-size="25" fill="#4b65a4" font-weight="bold">Squared error</text>
+    <path d="M43 378h272" stroke="#142e45" stroke-width="2.3" fill="none"/>
+    <text x="33" y="386" text-anchor="end" font-size="22" fill="#142e45">0</text>
+    <path d="M43 294h272" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="33" y="302" text-anchor="end" font-size="22" fill="#142e45">3</text>
+    <path d="M43 210h272" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="33" y="218" text-anchor="end" font-size="22" fill="#142e45">6</text>
+    <path d="M43 126h272" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="33" y="134" text-anchor="end" font-size="22" fill="#142e45">9</text>
+    <path d="M53 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="53" y="411" text-anchor="middle" font-size="22" fill="#142e45">−3</text>
+    <path d="M95 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="95" y="411" text-anchor="middle" font-size="22" fill="#142e45">−2</text>
+    <path d="M137 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="137" y="411" text-anchor="middle" font-size="22" fill="#142e45">−1</text>
+    <path d="M179 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="179" y="411" text-anchor="middle" font-size="22" fill="#142e45">0</text>
+    <path d="M221 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="221" y="411" text-anchor="middle" font-size="22" fill="#142e45">1</text>
+    <path d="M263 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="263" y="411" text-anchor="middle" font-size="22" fill="#142e45">2</text>
+    <path d="M305 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="305" y="411" text-anchor="middle" font-size="22" fill="#142e45">3</text>
+    <path d="M43 109V378" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <path d="M53 126Q179 630 305 126" stroke="#4b65a4" stroke-width="5" fill="none"/>
+    <!-- Absolute error. 42 pixels per residual unit. -->
+    <text x="509" y="88" text-anchor="middle" font-size="25" fill="#a44421" font-weight="bold">Absolute error</text>
+    <path d="M373 378h272" stroke="#142e45" stroke-width="2.3" fill="none"/>
+    <text x="363" y="386" text-anchor="end" font-size="22" fill="#142e45">0</text>
+    <path d="M373 294h272" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="363" y="302" text-anchor="end" font-size="22" fill="#142e45">1</text>
+    <path d="M373 210h272" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="363" y="218" text-anchor="end" font-size="22" fill="#142e45">2</text>
+    <path d="M373 126h272" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="363" y="134" text-anchor="end" font-size="22" fill="#142e45">3</text>
+    <path d="M383 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="383" y="411" text-anchor="middle" font-size="22" fill="#142e45">−3</text>
+    <path d="M425 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="425" y="411" text-anchor="middle" font-size="22" fill="#142e45">−2</text>
+    <path d="M467 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="467" y="411" text-anchor="middle" font-size="22" fill="#142e45">−1</text>
+    <path d="M509 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="509" y="411" text-anchor="middle" font-size="22" fill="#142e45">0</text>
+    <path d="M551 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="551" y="411" text-anchor="middle" font-size="22" fill="#142e45">1</text>
+    <path d="M593 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="593" y="411" text-anchor="middle" font-size="22" fill="#142e45">2</text>
+    <path d="M635 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="635" y="411" text-anchor="middle" font-size="22" fill="#142e45">3</text>
+    <path d="M373 109V378" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <path d="M383 126L509 378L635 126" stroke="#a44421" stroke-width="5" fill="none"/>
+    <!-- Huber, threshold 1. 42 pixels per residual unit. -->
+    <text x="845" y="88" text-anchor="middle" font-size="25" fill="#006963" font-weight="bold">Huber, threshold 1</text>
+    <path d="M709 378h272" stroke="#142e45" stroke-width="2.3" fill="none"/>
+    <text x="699" y="386" text-anchor="end" font-size="22" fill="#142e45">0</text>
+    <path d="M709 336h272" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="699" y="344" text-anchor="end" font-size="22" fill="#142e45">0.5</text>
+    <path d="M709 294h272" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="699" y="302" text-anchor="end" font-size="22" fill="#142e45">1</text>
+    <path d="M709 252h272" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="699" y="260" text-anchor="end" font-size="22" fill="#142e45">1.5</text>
+    <path d="M709 210h272" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="699" y="218" text-anchor="end" font-size="22" fill="#142e45">2</text>
+    <path d="M709 168h272" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="699" y="176" text-anchor="end" font-size="22" fill="#142e45">2.5</text>
+    <path d="M709 126h272" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="699" y="134" text-anchor="end" font-size="22" fill="#142e45">3</text>
+    <path d="M719 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="719" y="411" text-anchor="middle" font-size="22" fill="#142e45">−3</text>
+    <path d="M761 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="761" y="411" text-anchor="middle" font-size="22" fill="#142e45">−2</text>
+    <path d="M803 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="803" y="411" text-anchor="middle" font-size="22" fill="#142e45">−1</text>
+    <path d="M845 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="845" y="411" text-anchor="middle" font-size="22" fill="#142e45">0</text>
+    <path d="M887 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="887" y="411" text-anchor="middle" font-size="22" fill="#142e45">1</text>
+    <path d="M929 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="929" y="411" text-anchor="middle" font-size="22" fill="#142e45">2</text>
+    <path d="M971 378v7" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <text x="971" y="411" text-anchor="middle" font-size="22" fill="#142e45">3</text>
+    <path d="M709 109V378" stroke="#142e45" stroke-width="1.8" fill="none"/>
+    <path d="M803 110V378" stroke="#8eadaf" stroke-width="1.8" fill="none" stroke-dasharray="6 5"/>
+    <path d="M887 110V378" stroke="#8eadaf" stroke-width="1.8" fill="none" stroke-dasharray="6 5"/>
+    <path d="M719 168L803 336Q845 420 887 336L971 168" stroke="#006963" stroke-width="5" fill="none"/>
+    <path d="M803 326l10 10 -10 10 -10 -10z" fill="#006963" stroke="#ffffff" stroke-width="1.5"/>
+    <path d="M887 326l10 10 -10 10 -10 -10z" fill="#006963" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="500" y="461" text-anchor="middle" font-size="24" fill="#142e45" font-weight="bold">Residual e (actual minus predicted)</text>
+  </g>
+</svg>

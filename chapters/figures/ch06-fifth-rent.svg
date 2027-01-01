@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title description">
+  <title id="title">How raising a fifth rent changes the best constant quote for three losses</title>
+  <desc id="description">Four monthly rents stay fixed at 800, 850, 900 and 950 dollars. With a fifth rent of 1,000 dollars, all three losses favor a quote of 900 dollars. The mean squared error and Huber quotes rise together until the fifth rent reaches 1,125 dollars. At that point both quotes are 925 dollars. With a threshold of 200 dollars, the Huber quote stays at 925, while the mean squared error quote rises to 1,200 at a fifth rent of 2,500. The mean absolute error quote stays at 900 throughout.</desc>
+  <rect width="1000" height="520" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="23" fill="#142e45">
+    <text x="11" y="31" font-size="25" font-weight="bold">Best single quote ($)</text>
+    <text x="982" y="31" text-anchor="end">Other rents fixed at $800, $850, $900 and $950</text>
+    <!-- Horizontal position = 90 + 0.48 (r - 1000). Vertical position = 410 - 1.12 (quote - 900). -->
+    <g fill="none">
+      <path d="M90 74H810 M90 186H810 M90 298H810 M210 74V438 M330 74V438 M450 74V438 M570 74V438 M690 74V438 M810 74V438" stroke="#d6e0e5" stroke-width="1.6"/>
+      <path d="M90 58V438H816 M90 438v8 M210 438v8 M330 438v8 M450 438v8 M570 438v8 M690 438v8 M810 438v8" stroke="#142e45" stroke-width="2.2"/>
+    </g>
+    <g text-anchor="end">
+      <text x="73" y="82">1,200</text>
+      <text x="73" y="194">1,100</text>
+      <text x="73" y="306">1,000</text>
+      <text x="73" y="418">900</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="90" y="473">1,000</text>
+      <text x="210" y="473">1,250</text>
+      <text x="330" y="473">1,500</text>
+      <text x="450" y="473">1,750</text>
+      <text x="570" y="473">2,000</text>
+      <text x="690" y="473">2,250</text>
+      <text x="810" y="473">2,500</text>
+      <text x="450" y="508" font-size="25" font-weight="bold">Fifth monthly rent <tspan font-style="italic">r</tspan> ($)</text>
+    </g>
+    <g fill="none">
+      <polyline id="mae" points="90,410 810,410" stroke="#142e45" stroke-width="4.5" stroke-dasharray="13 7"/>
+      <polyline id="mse" points="90,410 810,74" stroke="#006963" stroke-width="5.5"/>
+      <polyline id="huber" points="90,410 150,382 810,382" stroke="#a44421" stroke-width="5.5" stroke-dasharray="8 8"/>
+    </g>
+    <path d="M150 204V364" stroke="#526780" stroke-width="2.6"/>
+    <path d="M143 357H157L150 370Z" fill="#526780"/>
+    <rect x="109" y="85" width="388" height="121" rx="10" fill="#edf2f8" stroke="#b2c4d0" stroke-width="1.5"/>
+    <text x="126" y="119" font-size="24" font-weight="bold">MSE and Huber rise together</text>
+    <text x="126" y="154">Both reach $925 at a fifth rent</text>
+    <text x="126" y="185">of $1,125. Only MSE rises further.</text>
+    <g stroke="#ffffff" stroke-width="2.5">
+      <circle cx="90" cy="410" r="8" fill="#142e45"/>
+      <circle cx="150" cy="382" r="9" fill="#a44421"/>
+      <circle cx="810" cy="74" r="9" fill="#006963"/>
+      <circle cx="810" cy="382" r="9" fill="#a44421"/>
+      <rect x="802" y="402" width="16" height="16" fill="#142e45"/>
+    </g>
+    <g font-weight="bold" font-size="24">
+      <text x="830" y="82" fill="#006963">MSE $1,200</text>
+      <text x="830" y="388" fill="#a44421">Huber $925</text>
+      <text x="830" y="421">MAE $900</text>
+    </g>
+    <text x="474" y="359" fill="#a44421">Huber threshold = $200</text>
+  </g>
+</svg>

@@ -16,7 +16,7 @@
 
 | Chapter | Topic | Learning goal |
 |:--:|:--|:--|
-| 06 | Mean Squared Error (MSE), Mean Absolute Error (MAE), and Huber Loss | Calculate how one extreme rent changes the prediction each loss favors. |
+| 06 | [Mean Squared Error (MSE), Mean Absolute Error (MAE), and Huber Loss](chapters/06-mse-mae-and-huber-loss.md) · [PDF](chapters/06-mse-mae-and-huber-loss.pdf) | Calculate how one extreme rent changes the prediction each loss favors. |
 | 07 | Sigmoid and Binary Cross-Entropy | Turn a spam score into a probability and derive the penalty for a wrong prediction. |
 | 08 | Softmax and Categorical Cross-Entropy | Convert three class scores into probabilities and calculate the loss for the correct class. |
 | 09 | Maximum Likelihood | Derive regression and classification losses from probability models for their labels. |
