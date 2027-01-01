@@ -20,7 +20,7 @@
 | 07 | [Sigmoid and Binary Cross-Entropy](chapters/07-sigmoid-and-binary-cross-entropy.md) · [PDF](chapters/07-sigmoid-and-binary-cross-entropy.pdf) | Turn a spam score into a probability and derive the penalty for a wrong prediction. |
 | 08 | [Softmax and Categorical Cross-Entropy](chapters/08-softmax-and-categorical-cross-entropy.md) · [PDF](chapters/08-softmax-and-categorical-cross-entropy.pdf) | Convert three class scores into probabilities and calculate the loss for the correct class. |
 | 09 | [Maximum Likelihood](chapters/09-maximum-likelihood.md) · [PDF](chapters/09-maximum-likelihood.pdf) | Derive regression and classification losses from probability models for their labels. |
-| 10 | Contrastive and Triplet Losses | Compute both losses and show how each pulls matching photos closer together. |
+| 10 | [Contrastive and Triplet Losses](chapters/10-contrastive-and-triplet-losses.md) · [PDF](chapters/10-contrastive-and-triplet-losses.pdf) | Compute both losses and show how each pulls matching photos closer together. |
 
 ### Stage 3 · Neural Networks
 

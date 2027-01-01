@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-labelledby="title description">
+  <title id="title">A single update moves the anchor closer to P and farther from N</title>
+  <desc id="description">Both coordinate plots have the same scale. Initially A is at (0, 0), P at (2, 0) and N at (0, 1). After one step A is at (0.4, −0.2), P at (1.6, 0) and N at (0, 1.2). The squared distance from A to P falls from 4 to 1.48. The squared distance from A to N rises from 1 to 2.12. With a margin of one, triplet loss falls from 4 to 0.36.</desc>
+  <rect width="1000" height="550" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="24" fill="#142e45">
+    <!-- Within each plot, x = 70 + 170 times the first coordinate.
+         y = 311 − 170 times the second coordinate. -->
+    <g transform="translate(0 0)">
+      <rect x="8" y="7" width="474" height="59" fill="#ecf1f4"/>
+      <text x="245" y="46" text-anchor="middle" font-size="27" font-weight="bold">Before · Loss = 4</text>
+      <path d="M70 87V397H464 M70 141H464 M70 311H464 M240 87V397 M410 87V397" fill="none" stroke="#cfdee1" stroke-width="2"/>
+      <g text-anchor="end" font-size="22">
+        <text x="47" y="149">1</text>
+        <text x="47" y="319">0</text>
+      </g>
+      <g text-anchor="middle" font-size="22">
+        <text x="70" y="425">0</text>
+        <text x="240" y="425">1</text>
+        <text x="410" y="425">2</text>
+      </g>
+      <path d="M70 311L410 311" stroke="#006963" stroke-width="5.5" fill="none"/>
+      <path d="M70 311L70 141" stroke="#a44421" stroke-width="5.5" stroke-dasharray="15 8" fill="none"/>
+      <g stroke="#ffffff" stroke-width="3">
+        <circle cx="70" cy="311" r="11.5"/>
+        <circle cx="410" cy="311" r="11.5" fill="#006963"/>
+        <circle cx="70" cy="141" r="11.5" fill="#a44421"/>
+      </g>
+      <g font-size="25" font-weight="bold">
+        <text x="80" y="348">A (0, 0)</text>
+        <text x="398" y="282" fill="#006963" text-anchor="end">P (2, 0)</text>
+        <text x="102" y="123" fill="#a44421">N (0, 1)</text>
+      </g>
+      <path d="M28 465H79" stroke="#006963" stroke-width="5.5"/>
+      <path d="M260 465H311" stroke="#a44421" stroke-width="5.5" stroke-dasharray="13 6"/>
+      <g font-weight="bold" font-size="26">
+        <text x="91" y="474" fill="#006963">AP² = 4</text>
+        <text x="323" y="474" fill="#a44421">AN² = 1</text>
+      </g>
+    </g>
+    <g transform="translate(510 0)">
+      <rect x="8" y="7" width="474" height="59" fill="#e4f3f1"/>
+      <text x="245" y="46" text-anchor="middle" font-size="27" font-weight="bold">After one step · Loss = 0.36</text>
+      <path d="M70 87V397H464 M70 141H464 M70 311H464 M240 87V352 M240 389V397 M410 87V397" fill="none" stroke="#cfdee1" stroke-width="2"/>
+      <g text-anchor="end" font-size="22">
+        <text x="47" y="149">1</text>
+        <text x="47" y="319">0</text>
+      </g>
+      <g text-anchor="middle" font-size="22">
+        <text x="70" y="425">0</text>
+        <text x="240" y="425">1</text>
+        <text x="410" y="425">2</text>
+      </g>
+      <path d="M138 345L342 311" stroke="#006963" stroke-width="5.5" fill="none"/>
+      <path d="M138 345L70 107" stroke="#a44421" stroke-width="5.5" stroke-dasharray="15 8" fill="none"/>
+      <g stroke="#ffffff" stroke-width="3">
+        <circle cx="138" cy="345" r="11.5"/>
+        <circle cx="342" cy="311" r="11.5" fill="#006963"/>
+        <circle cx="70" cy="107" r="11.5" fill="#a44421"/>
+      </g>
+      <g font-size="25" font-weight="bold">
+        <text x="145" y="380">A (0.4, −0.2)</text>
+        <text x="342" y="282" fill="#006963" text-anchor="middle">P (1.6, 0)</text>
+        <text x="102" y="116" fill="#a44421">N (0, 1.2)</text>
+      </g>
+      <path d="M28 465H79" stroke="#006963" stroke-width="5.5"/>
+      <path d="M260 465H311" stroke="#a44421" stroke-width="5.5" stroke-dasharray="13 6"/>
+      <g font-weight="bold" font-size="26">
+        <text x="91" y="474" fill="#006963">AP² = 1.48</text>
+        <text x="323" y="474" fill="#a44421">AN² = 2.12</text>
+      </g>
+    </g>
+    <path d="M500 82V481 M8 494H992" stroke="#cfdee1" stroke-width="2" fill="none"/>
+    <text x="500" y="532" text-anchor="middle" font-size="24">Both plots use the same scale. The triplet margin is 1.</text>
+  </g>
+</svg>

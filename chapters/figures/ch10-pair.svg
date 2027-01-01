@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-labelledby="title description">
+  <title id="title">Pairwise contrastive loss with margin two</title>
+  <desc id="description">For a match, label one, the loss rises as half the squared Euclidean distance D. For a different design, label zero, it falls as half the square of two minus D up to D equal to two, then stays at zero. The curves cross at D equal to one with loss 0.5. At D equal to two, a matching pair costs two.</desc>
+  <rect width="1000" height="550" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="24" fill="#142e45">
+    <text x="12" y="39" font-size="27" font-weight="bold">Pair loss</text>
+    <path d="M202 30H269" stroke="#006963" stroke-width="5.5"/>
+    <text x="285" y="39" font-size="25" fill="#006963" font-weight="bold">Match (<tspan font-style="italic">y</tspan> = 1)</text>
+    <path d="M492 30H559" stroke="#a44421" stroke-width="5.5" stroke-dasharray="16 9"/>
+    <text x="575" y="39" font-size="25" fill="#a44421" font-weight="bold">Different (<tspan font-style="italic">y</tspan> = 0)</text>
+    <text x="987" y="39" text-anchor="end">Margin <tspan font-style="italic">m</tspan> = 2</text>
+    <!-- x = 72 + 360D, y = 440 − 112 times the pair loss. -->
+    <path d="M72 104H972 M72 160H972 M72 216H972 M72 272H972 M72 328H972 M72 384H972" fill="none" stroke="#cfdee1" stroke-width="1.8"/>
+    <path d="M72 78V440H972 M72 440v8 M252 440v8 M432 440v8 M612 440v8 M792 440v8 M972 440v8" fill="none" stroke="#142e45" stroke-width="2.2"/>
+    <g font-size="23" text-anchor="end">
+      <text x="54" y="112">3</text>
+      <text x="54" y="168">2.5</text>
+      <text x="54" y="224" font-weight="bold">2</text>
+      <text x="54" y="280">1.5</text>
+      <text x="54" y="336">1</text>
+      <text x="54" y="392" font-weight="bold">0.5</text>
+      <text x="54" y="448">0</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="72" y="479">0</text>
+      <text x="252" y="479">0.5</text>
+      <text x="432" y="479" font-weight="bold">1</text>
+      <text x="612" y="479">1.5</text>
+      <text x="792" y="479" font-weight="bold">2</text>
+      <text x="972" y="479">2.5</text>
+      <text x="522" y="531" font-size="26" font-weight="bold">Euclidean distance <tspan font-style="italic">D</tspan></text>
+    </g>
+    <path d="M432 384V440 M792 216V440" stroke="#677e8d" stroke-width="2.4" stroke-dasharray="7 6" fill="none"/>
+    <path d="M72 440Q522 440 972 90" stroke="#006963" stroke-width="5.5" fill="none"/>
+    <path d="M72 216Q432 440 792 440H972" stroke="#a44421" stroke-width="6" fill="none" stroke-dasharray="16 9"/>
+    <g stroke="#ffffff" stroke-width="3">
+      <circle cx="432" cy="384" r="10.5"/>
+      <circle cx="792" cy="216" r="10.5" fill="#006963"/>
+      <circle cx="792" cy="440" r="10.5" fill="#a44421"/>
+    </g>
+    <path d="M432 299V365" stroke="#142e45" stroke-width="2.3"/>
+    <rect x="297" y="207" width="270" height="92" rx="5" fill="#ecf1f4"/>
+    <g text-anchor="middle">
+      <text x="432" y="244" font-size="25" font-weight="bold">At <tspan font-style="italic">D</tspan> = 1</text>
+      <text x="432" y="278">Both losses are 0.5</text>
+    </g>
+    <path d="M682 130H746L784 200" stroke="#006963" stroke-width="2.5" fill="none"/>
+    <text x="664" y="139" font-weight="bold" fill="#006963" text-anchor="end">Match loss = 2 at <tspan font-style="italic">D</tspan> = 2</text>
+    <path d="M886 387V423" stroke="#a44421" stroke-width="2.5" fill="none"/>
+    <rect x="805" y="259" width="162" height="128" rx="5" fill="#fcf4ef"/>
+    <g text-anchor="middle" fill="#a44421">
+      <text x="886" y="293" font-weight="bold">Different</text>
+      <text x="886" y="331">Zero loss</text>
+      <text x="886" y="365">for <tspan font-style="italic">D</tspan> ≥ 2</text>
+    </g>
+  </g>
+</svg>

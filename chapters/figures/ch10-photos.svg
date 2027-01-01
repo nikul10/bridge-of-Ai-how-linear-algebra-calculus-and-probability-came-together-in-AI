@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-labelledby="title description">
+  <title id="title">Which photo matches the mug in A?</title>
+  <desc id="description">The anchor A shows a cream mug with two teal bands and the handle on the right against a warm background. The positive P shows the same design with the handle on the left against blue. The negative N shows orange dots on a cream mug against the same warm background as A. The goal is to match the catalog design.</desc>
+  <rect width="1000" height="550" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="glaze">
+      <stop offset="0" stop-color="#d7c2a1"/>
+      <stop offset="0.16" stop-color="#fff5d9"/>
+      <stop offset="0.39" stop-color="#fffbee"/>
+      <stop offset="0.70" stop-color="#f8ebcb"/>
+      <stop offset="0.96" stop-color="#c8b292"/>
+      <stop offset="1" stop-color="#e5cfad"/>
+    </linearGradient>
+    <linearGradient id="stripe">
+      <stop offset="0" stop-color="#004b4b"/>
+      <stop offset="0.23" stop-color="#148883"/>
+      <stop offset="0.65" stop-color="#006963"/>
+      <stop offset="0.95" stop-color="#00413e"/>
+      <stop offset="1" stop-color="#005d56"/>
+    </linearGradient>
+    <linearGradient id="inside" x1="0.1" x2="0.9" y1="0.2" y2="0.9">
+      <stop offset="0" stop-color="#a28766"/>
+      <stop offset="1" stop-color="#f4e5c3"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" x2="0.85" y1="0" y2="1">
+      <stop offset="0" stop-color="#f4cfab"/>
+      <stop offset="1" stop-color="#db9366"/>
+    </linearGradient>
+    <linearGradient id="cool" x1="0" x2="1" y1="1" y2="0">
+      <stop offset="0" stop-color="#6793b0"/>
+      <stop offset="1" stop-color="#a7d6e9"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop offset="0" stop-color="#36261d" stop-opacity="0.48"/>
+      <stop offset="0.62" stop-color="#36261d" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#36261d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g font-family="Liberation Sans, sans-serif" font-size="24" fill="#142e45">
+    <text x="500" y="39" text-anchor="middle" font-size="30" font-weight="bold">Which mug matches the design in photo A?</text>
+    <!-- Photo A -->
+    <g transform="translate(24 128)">
+      <text x="144" y="-31" text-anchor="middle" font-weight="bold" font-size="27" fill="#142e45">A · Anchor</text>
+      <rect x="-7" y="-7" width="312" height="360" fill="#e2e9ec"/>
+      <rect x="-12" y="-12" width="312" height="360" fill="#ffffff" stroke="#a5b9c1" stroke-width="1.8"/>
+      <g>
+        <path d="M0 0H288V180H0Z" fill="url(#warm)"/>
+        <path d="M0 180H288V280H0Z" fill="#e8b58b"/>
+        <path d="M0 0H57L196 180H35L0 134Z M79 0H127L266 180H218Z" fill="#fff9da" opacity="0.38"/>
+        <path d="M35 180H196L151 280H0V248Z M218 180H266L241 280H185Z" fill="#fff3ce" opacity="0.28"/>
+        <g transform="translate(117 71)">
+          <ellipse cx="23" cy="150" rx="126" ry="31" fill="url(#shadow)"/>
+          <ellipse cx="0" cy="149" rx="83" ry="21" fill="url(#shadow)"/>
+          <path d="M-58 134V149C-58 169 58 169 58 149V134Z" fill="#c9b79a" stroke="#796244" stroke-width="1.6"/>
+          <g fill="none" stroke-linecap="round">
+            <path d="M77 35C151 -8 148 107 70 112" stroke="#846749" stroke-width="27"/>
+            <path d="M77 35C151 -8 148 107 70 112" stroke="#d0ba99" stroke-width="23"/>
+            <path d="M77 31C147 -8 145 100 70 108" stroke="#f9edcf" stroke-width="16"/>
+            <path d="M93 21C126 11 138 37 127 62" stroke="#fff9e8" stroke-width="5"/>
+          </g>
+          <path d="M-82 0L-70 131C-68 169 68 169 70 131L82 0Z" fill="url(#glaze)" stroke="#8a7151" stroke-width="2"/>
+          <path d="M-79.1 34C-68 62 68 62 79.1 34L77.2 56C66 84 -66 84 -77.2 56Z" fill="url(#stripe)"/>
+          <path d="M-74.5 84C-64 112 64 112 74.5 84L72.5 106C62 134 -62 134 -72.5 106Z" fill="url(#stripe)"/>
+          <path d="M-58 22L-49 134" fill="none" stroke="#ffffff" stroke-opacity="0.20" stroke-width="10" stroke-linecap="round"/>
+          <ellipse rx="82" ry="23" fill="#fff9e6" stroke="#8a7151" stroke-width="2"/>
+          <ellipse rx="73" ry="15" fill="url(#inside)" stroke="#ba9d76" stroke-width="1.5"/>
+        </g>
+      </g>
+      <g transform="translate(-11 0)" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="71" cy="306" r="10"/><path d="M78 313L89 324"/>
+      </g>
+      <text x="93" y="319" font-size="25" font-weight="bold" fill="#142e45">Query photo</text>
+    </g>
+    <!-- Photo P -->
+    <g transform="translate(356 128)">
+      <text x="144" y="-31" text-anchor="middle" font-weight="bold" font-size="27" fill="#006963">P · Positive</text>
+      <rect x="-7" y="-7" width="312" height="360" fill="#e2e9ec"/>
+      <rect x="-12" y="-12" width="312" height="360" fill="#ffffff" stroke="#a5b9c1" stroke-width="1.8"/>
+      <g>
+        <path d="M0 0H288V174H0Z" fill="url(#cool)"/>
+        <path d="M0 174H288V280H0Z" fill="#a7c4d3"/>
+        <path d="M288 0H226L84 174H242L288 118Z M0 174H50L192 0H152L10 174Z" fill="#e5f1fc" opacity="0.25"/>
+        <path d="M84 174H242L288 258V280H106Z" fill="#dae5f1" opacity="0.4"/>
+        <g transform="translate(171 71) scale(-1 1)">
+          <ellipse cx="23" cy="150" rx="126" ry="31" fill="url(#shadow)"/>
+          <ellipse cx="0" cy="149" rx="83" ry="21" fill="url(#shadow)"/>
+          <path d="M-58 134V149C-58 169 58 169 58 149V134Z" fill="#c9b79a" stroke="#796244" stroke-width="1.6"/>
+          <g fill="none" stroke-linecap="round">
+            <path d="M77 35C151 -8 148 107 70 112" stroke="#846749" stroke-width="27"/>
+            <path d="M77 35C151 -8 148 107 70 112" stroke="#d0ba99" stroke-width="23"/>
+            <path d="M77 31C147 -8 145 100 70 108" stroke="#f9edcf" stroke-width="16"/>
+            <path d="M93 21C126 11 138 37 127 62" stroke="#fff9e8" stroke-width="5"/>
+          </g>
+          <path d="M-82 0L-70 131C-68 169 68 169 70 131L82 0Z" fill="url(#glaze)" stroke="#8a7151" stroke-width="2"/>
+          <path d="M-79.1 34C-68 62 68 62 79.1 34L77.2 56C66 84 -66 84 -77.2 56Z" fill="url(#stripe)"/>
+          <path d="M-74.5 84C-64 112 64 112 74.5 84L72.5 106C62 134 -62 134 -72.5 106Z" fill="url(#stripe)"/>
+          <path d="M-58 22L-49 134" fill="none" stroke="#ffffff" stroke-opacity="0.20" stroke-width="10" stroke-linecap="round"/>
+          <ellipse rx="82" ry="31" fill="#fff9e6" stroke="#8a7151" stroke-width="2"/>
+          <ellipse rx="73" ry="23" fill="url(#inside)" stroke="#ba9d76" stroke-width="1.5"/>
+        </g>
+      </g>
+      <g transform="translate(-11 0)" fill="none" stroke="#006963" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M52 310L62 320L80 300"/>
+      </g>
+      <text x="83" y="319" font-size="25" font-weight="bold" fill="#006963">Same design</text>
+    </g>
+    <!-- Photo N -->
+    <g transform="translate(688 128)">
+      <text x="144" y="-31" text-anchor="middle" font-weight="bold" font-size="27" fill="#a44421">N · Negative</text>
+      <rect x="-7" y="-7" width="312" height="360" fill="#e2e9ec"/>
+      <rect x="-12" y="-12" width="312" height="360" fill="#ffffff" stroke="#a5b9c1" stroke-width="1.8"/>
+      <g>
+        <path d="M0 0H288V180H0Z" fill="url(#warm)"/>
+        <path d="M0 180H288V280H0Z" fill="#e8b58b"/>
+        <path d="M0 0H57L196 180H35L0 134Z M79 0H127L266 180H218Z" fill="#fff9da" opacity="0.38"/>
+        <path d="M35 180H196L151 280H0V248Z M218 180H266L241 280H185Z" fill="#fff3ce" opacity="0.28"/>
+        <g transform="translate(117 71)">
+          <ellipse cx="23" cy="150" rx="126" ry="31" fill="url(#shadow)"/>
+          <ellipse cx="0" cy="149" rx="83" ry="21" fill="url(#shadow)"/>
+          <path d="M-58 134V149C-58 169 58 169 58 149V134Z" fill="#c9b79a" stroke="#796244" stroke-width="1.6"/>
+          <g fill="none" stroke-linecap="round">
+            <path d="M77 35C151 -8 148 107 70 112" stroke="#846749" stroke-width="27"/>
+            <path d="M77 35C151 -8 148 107 70 112" stroke="#d0ba99" stroke-width="23"/>
+            <path d="M77 31C147 -8 145 100 70 108" stroke="#f9edcf" stroke-width="16"/>
+            <path d="M93 21C126 11 138 37 127 62" stroke="#fff9e8" stroke-width="5"/>
+          </g>
+          <path d="M-82 0L-70 131C-68 169 68 169 70 131L82 0Z" fill="url(#glaze)" stroke="#8a7151" stroke-width="2"/>
+          <g fill="#d65a1c">
+            <ellipse cx="-63" cy="39" rx="8" ry="12"/>
+            <circle cx="-26" cy="49" r="12"/>
+            <circle cx="26" cy="49" r="12"/>
+            <ellipse cx="63" cy="39" rx="8" ry="12" fill="#b94313"/>
+            <ellipse cx="-48" cy="77" rx="10" ry="12"/>
+            <circle cx="0" cy="85" r="12"/>
+            <ellipse cx="48" cy="77" rx="10" ry="12"/>
+            <ellipse cx="-58" cy="110" rx="8" ry="12"/>
+            <circle cx="-23" cy="121" r="12"/>
+            <circle cx="23" cy="121" r="12"/>
+            <ellipse cx="58" cy="110" rx="8" ry="12" fill="#b94313"/>
+          </g>
+          <path d="M-58 22L-49 134" fill="none" stroke="#ffffff" stroke-opacity="0.20" stroke-width="10" stroke-linecap="round"/>
+          <ellipse rx="82" ry="23" fill="#fff9e6" stroke="#8a7151" stroke-width="2"/>
+          <ellipse rx="73" ry="15" fill="url(#inside)" stroke="#ba9d76" stroke-width="1.5"/>
+        </g>
+      </g>
+      <g transform="translate(-11 0)" fill="none" stroke="#a44421" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M41 300L61 320 M41 320L61 300"/>
+      </g>
+      <text x="65" y="319" font-size="25" font-weight="bold" fill="#a44421">Different design</text>
+    </g>
+    <text x="500" y="530" text-anchor="middle" font-size="25">A and P share the two teal bands. A and N share the background.</text>
+  </g>
+</svg>
