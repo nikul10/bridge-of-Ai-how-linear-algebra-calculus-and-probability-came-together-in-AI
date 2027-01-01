@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-labelledby="title description">
+  <title id="title">Normal density and the probability of a timing error within one minute</title>
+  <desc id="description">The normal distribution has mean zero and standard deviation one minute. The density curve reaches a height of about 0.399 per minute at zero. The shaded area under the curve from minus one to plus one minute gives a probability of about 0.683.</desc>
+  <rect width="1000" height="550" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="24" fill="#142e45">
+    <text x="12" y="39" font-size="27" font-weight="bold">Normal density (per minute)</text>
+    <text x="988" y="39" text-anchor="end">Mean 0 minutes · Standard deviation 1 minute</text>
+    <!-- x = 522 + 148 times the error. y = 440 − 860 times the density. -->
+    <path d="M78 96H966 M78 182H966 M78 268H966 M78 354H966" fill="none" stroke="#cfdee1" stroke-width="1.8"/>
+    <path d="M374 231.905
+      C382.222 220.344 390.444 208.78 398.667 197.556
+      C406.889 186.332 415.111 175.45 423.333 165.275
+      C431.556 155.1 439.778 145.634 448 137.224
+      C456.222 128.813 464.444 121.461 472.667 115.45
+      C480.889 109.44 489.111 104.775 497.333 101.642
+      C505.556 98.509 513.778 96.91 522 96.91
+      C530.222 96.91 538.444 98.509 546.667 101.642
+      C554.889 104.775 563.111 109.44 571.333 115.45
+      C579.556 121.461 587.778 128.813 596 137.224
+      C604.222 145.634 612.444 155.1 620.667 165.275
+      C628.889 175.45 637.111 186.332 645.333 197.556
+      C653.556 208.78 661.778 220.344 670 231.905
+      V440H374Z" fill="#bce4df"/>
+    <path d="M78 72V440H966 M78 440v8 M226 440v8 M374 440v8 M522 440v8 M670 440v8 M818 440v8 M966 440v8" fill="none" stroke="#142e45" stroke-width="2.2"/>
+    <g text-anchor="end" font-size="23">
+      <text x="61" y="104">0.4</text>
+      <text x="61" y="190">0.3</text>
+      <text x="61" y="276">0.2</text>
+      <text x="61" y="362">0.1</text>
+      <text x="61" y="448">0</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="78" y="479">−3</text>
+      <text x="226" y="479">−2</text>
+      <text x="374" y="479" fill="#006963" font-weight="bold">−1</text>
+      <text x="522" y="479">0</text>
+      <text x="670" y="479" fill="#006963" font-weight="bold">1</text>
+      <text x="818" y="479">2</text>
+      <text x="966" y="479">3</text>
+      <text x="522" y="531" font-size="26" font-weight="bold">Signed timing error (minutes)</text>
+    </g>
+    <path d="M374 231.905V440 M670 231.905V440" stroke="#006963" stroke-width="2.3" fill="none"/>
+    <path d="M78 436.189
+      C86.222 435.553 94.444 434.778 102.667 433.803
+      C110.889 432.827 119.111 431.651 127.333 430.199
+      C135.556 428.748 143.778 427.019 152 424.926
+      C160.222 422.832 168.444 420.372 176.667 417.449
+      C184.889 414.526 193.111 411.138 201.333 407.189
+      C209.556 403.239 217.778 398.727 226 393.568
+      C234.222 388.409 242.444 382.602 250.667 376.092
+      C258.889 369.583 267.111 362.371 275.333 354.45
+      C283.556 346.528 291.778 337.897 300 328.615
+      C308.222 319.333 316.444 309.399 324.667 298.951
+      C332.889 288.503 341.111 277.541 349.333 266.281
+      C357.556 255.022 365.778 243.466 374 231.905
+      C382.222 220.344 390.444 208.78 398.667 197.556
+      C406.889 186.332 415.111 175.45 423.333 165.275
+      C431.556 155.1 439.778 145.634 448 137.224
+      C456.222 128.813 464.444 121.461 472.667 115.45
+      C480.889 109.44 489.111 104.775 497.333 101.642
+      C505.556 98.509 513.778 96.91 522 96.91
+      C530.222 96.91 538.444 98.509 546.667 101.642
+      C554.889 104.775 563.111 109.44 571.333 115.45
+      C579.556 121.461 587.778 128.813 596 137.224
+      C604.222 145.634 612.444 155.1 620.667 165.275
+      C628.889 175.45 637.111 186.332 645.333 197.556
+      C653.556 208.78 661.778 220.344 670 231.905
+      C678.222 243.466 686.444 255.022 694.667 266.281
+      C702.889 277.541 711.111 288.503 719.333 298.951
+      C727.556 309.399 735.778 319.333 744 328.615
+      C752.222 337.897 760.444 346.528 768.667 354.45
+      C776.889 362.371 785.111 369.583 793.333 376.092
+      C801.556 382.602 809.778 388.409 818 393.568
+      C826.222 398.727 834.444 403.239 842.667 407.189
+      C850.889 411.138 859.111 414.526 867.333 417.449
+      C875.556 420.372 883.778 422.832 892 424.926
+      C900.222 427.019 908.444 428.748 916.667 430.199
+      C924.889 431.651 933.111 432.827 941.333 433.803
+      C949.556 434.778 957.778 435.553 966 436.189" stroke="#006963" stroke-width="5.5" fill="none"/>
+    <circle cx="522" cy="96.91" r="10.5" fill="#a44421" stroke="#ffffff" stroke-width="3"/>
+    <path d="M316 97L367 72H477L506 90" stroke="#a44421" stroke-width="2.5" fill="none"/>
+    <rect x="105" y="97" width="265" height="94" rx="5" fill="#fcf4ef"/>
+    <text x="124" y="133" fill="#a44421" font-size="25" font-weight="bold">Height at zero</text>
+    <text x="124" y="168">≈ 0.399 per minute</text>
+    <g text-anchor="middle">
+      <text x="522" y="296" font-size="25" font-weight="bold" fill="#006963">Shaded area</text>
+      <text x="522" y="335">Probability ≈ 0.683</text>
+    </g>
+  </g>
+</svg>

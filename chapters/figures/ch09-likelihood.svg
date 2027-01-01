@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-labelledby="title description">
+  <title id="title">How likely is this exact sequence of escalation flags?</title>
+  <desc id="description">A one marks an escalated message. For four independent messages with shared escalation probability p, the likelihood of the ordered record one, zero, one, one is p cubed times one minus p. The curve starts and ends at zero. At p equal to one half the likelihood is 0.0625, and at three quarters it reaches a peak of about 0.10547.</desc>
+  <rect width="1000" height="550" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="24" fill="#142e45">
+    <text x="12" y="39" font-size="27" font-weight="bold">Likelihood <tspan font-style="italic">L</tspan>(<tspan font-style="italic">p</tspan>) = <tspan font-style="italic">p</tspan>³(1 − <tspan font-style="italic">p</tspan>)</text>
+    <text x="540" y="39" text-anchor="end">Ordered record</text>
+    <g text-anchor="middle" font-weight="bold">
+      <rect x="560" y="9" width="44" height="42" rx="4" fill="#006963"/>
+      <rect x="613" y="9" width="44" height="42" rx="4" fill="#e2ebef"/>
+      <rect x="666" y="9" width="44" height="42" rx="4" fill="#006963"/>
+      <rect x="719" y="9" width="44" height="42" rx="4" fill="#006963"/>
+      <text x="582" y="39" fill="#ffffff">1</text>
+      <text x="635" y="39">0</text>
+      <text x="688" y="39" fill="#ffffff">1</text>
+      <text x="741" y="39" fill="#ffffff">1</text>
+    </g>
+    <text x="990" y="39" text-anchor="end">1 means escalated</text>
+    <!-- x = 96 + 872p, y = 440 − 3000L. -->
+    <path d="M96 80H968 M96 140H968 M96 200H968 M96 260H968 M96 320H968 M96 380H968" fill="none" stroke="#cfdee1" stroke-width="1.8"/>
+    <path d="M96 80V440H968 M96 440v8 M314 440v8 M532 440v8 M750 440v8 M968 440v8" fill="none" stroke="#142e45" stroke-width="2.2"/>
+    <g text-anchor="end" font-size="23">
+      <text x="78" y="88">0.12</text>
+      <text x="78" y="148">0.10</text>
+      <text x="78" y="208">0.08</text>
+      <text x="78" y="268">0.06</text>
+      <text x="78" y="328">0.04</text>
+      <text x="78" y="388">0.02</text>
+      <text x="78" y="448">0</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="96" y="479">0</text>
+      <text x="314" y="479">1/4</text>
+      <text x="532" y="479" font-weight="bold">1/2</text>
+      <text x="750" y="479" font-weight="bold">3/4</text>
+      <text x="968" y="479">1</text>
+      <text x="532" y="531" font-size="26" font-weight="bold">Shared escalation probability <tspan font-style="italic">p</tspan></text>
+    </g>
+    <path d="M532 252.5V440 M750 123.594V440" stroke="#93543a" stroke-width="2.4" stroke-dasharray="8 7" fill="none"/>
+    <path d="M96 440
+      C110.533 440 125.067 439.994 139.6 439.644
+      C154.133 439.294 168.667 438.6 183.2 437.3
+      C197.733 436 212.267 434.094 226.8 431.394
+      C241.333 428.694 255.867 425.2 270.4 420.8
+      C284.933 416.4 299.467 411.094 314 404.844
+      C328.533 398.594 343.067 391.4 357.6 383.3
+      C372.133 375.2 386.667 366.194 401.2 356.394
+      C415.733 346.594 430.267 336 444.8 324.8
+      C459.333 313.6 473.867 301.794 488.4 289.644
+      C502.933 277.494 517.467 265 532 252.5
+      C546.533 240 561.067 227.494 575.6 215.394
+      C590.133 203.294 604.667 191.6 619.2 180.8
+      C633.733 170 648.267 160.094 662.8 151.644
+      C677.333 143.194 691.867 136.2 706.4 131.3
+      C720.933 126.4 735.467 123.594 750 123.594
+      C764.533 123.594 779.067 126.4 793.6 132.8
+      C808.133 139.2 822.667 149.194 837.2 163.644
+      C851.733 178.094 866.267 197 880.8 221.3
+      C895.333 245.6 909.867 275.294 924.4 311.394
+      C938.933 347.494 953.467 390 968 440" stroke="#006963" stroke-width="5.5" fill="none"/>
+    <g fill="#a44421" stroke="#ffffff" stroke-width="3">
+      <circle cx="532" cy="252.5" r="10.5"/>
+      <circle cx="750" cy="123.594" r="11.5"/>
+    </g>
+    <path d="M371 228H474L516 247 M553 114H662L730 121" stroke="#a44421" stroke-width="2.5" fill="none"/>
+    <rect x="306" y="92" width="247" height="94" rx="5" fill="#fcf4ef"/>
+    <g font-size="25" font-weight="bold">
+      <text x="180" y="237"><tspan font-style="italic">L</tspan>(1/2) = 0.0625</text>
+      <text x="329" y="128" fill="#a44421">Peak at <tspan font-style="italic">p</tspan> = 3/4</text>
+    </g>
+    <text x="329" y="163"><tspan font-style="italic">L</tspan>(3/4) ≈ 0.10547</text>
+  </g>
+</svg>
