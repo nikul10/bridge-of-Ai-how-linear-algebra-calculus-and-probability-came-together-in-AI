@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-labelledby="title description">
+  <title id="title">Splitting eight listings by row or by apartment</title>
+  <desc id="description">Apartments A, B, C and D each have two listings. In the row split, A1 B1 C1 D1 are in training, A2 B2 in validation and C2 D2 in testing. All four apartments appear in multiple sets. In the apartment split, A1 A2 B1 B2 are in training, C1 C2 in validation and D1 D2 in testing. No apartment crosses a boundary. Both splits have four training, two validation and two test rows.</desc>
+  <rect width="1000" height="480" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" fill="#142e45">
+    <g font-size="26" font-weight="bold" text-anchor="middle">
+      <rect x="6" y="6" width="202" height="70" rx="9" fill="#f1f5f8"/>
+      <rect x="222" y="6" width="374" height="70" rx="9"/>
+      <rect x="610" y="6" width="185" height="70" rx="9" fill="#006963"/>
+      <rect x="809" y="6" width="185" height="70" rx="9" fill="#a44421"/>
+      <text x="107" y="50">Split by</text>
+      <g fill="#ffffff">
+        <text x="409" y="50">Training</text>
+        <text x="702" y="50">Validation</text>
+        <text x="901" y="50">Test</text>
+      </g>
+    </g>
+    <g fill="none" stroke="#afc3cc" stroke-width="2">
+      <path d="M603 88V197 M802 88V197 M603 285V394 M802 285V394" stroke-dasharray="7 6"/>
+      <path d="M6 266H994"/>
+    </g>
+    <g font-weight="bold" font-size="28" text-anchor="middle">
+      <text x="107" y="152">Row</text>
+      <text x="107" y="349">Apartment</text>
+    </g>
+    <g fill="#e1ebf4" stroke="#486986" stroke-width="2">
+      <rect x="227" y="106" width="81" height="72" rx="11"/>
+      <rect x="615" y="106" width="81" height="72" rx="11"/>
+      <rect x="227" y="303" width="81" height="72" rx="11"/>
+      <rect x="321" y="303" width="81" height="72" rx="11"/>
+    </g>
+    <g fill="#e1f3ef" stroke="#33847c" stroke-width="2">
+      <rect x="321" y="106" width="81" height="72" rx="11"/>
+      <rect x="709" y="106" width="81" height="72" rx="11"/>
+      <rect x="415" y="303" width="81" height="72" rx="11"/>
+      <rect x="509" y="303" width="81" height="72" rx="11"/>
+    </g>
+    <g fill="#fcf0e2" stroke="#bd6d39" stroke-width="2">
+      <rect x="415" y="106" width="81" height="72" rx="11"/>
+      <rect x="814" y="106" width="81" height="72" rx="11"/>
+      <rect x="615" y="303" width="81" height="72" rx="11"/>
+      <rect x="709" y="303" width="81" height="72" rx="11"/>
+    </g>
+    <g fill="#f1e7f8" stroke="#88629a" stroke-width="2">
+      <rect x="509" y="106" width="81" height="72" rx="11"/>
+      <rect x="908" y="106" width="81" height="72" rx="11"/>
+      <rect x="814" y="303" width="81" height="72" rx="11"/>
+      <rect x="908" y="303" width="81" height="72" rx="11"/>
+    </g>
+    <g font-weight="bold" font-size="30" text-anchor="middle">
+      <text x="267" y="152">A1</text>
+      <text x="361" y="152">B1</text>
+      <text x="455" y="152">C1</text>
+      <text x="549" y="152">D1</text>
+      <text x="655" y="152">A2</text>
+      <text x="749" y="152">B2</text>
+      <text x="854" y="152">C2</text>
+      <text x="948" y="152">D2</text>
+      <text x="267" y="349">A1</text>
+      <text x="361" y="349">A2</text>
+      <text x="455" y="349">B1</text>
+      <text x="549" y="349">B2</text>
+      <text x="655" y="349">C1</text>
+      <text x="749" y="349">C2</text>
+      <text x="854" y="349">D1</text>
+      <text x="948" y="349">D2</text>
+    </g>
+    <g font-size="25" font-weight="bold">
+      <text x="227" y="232" fill="#a44421">All four apartments appear in two sets each.</text>
+      <text x="227" y="429" fill="#006963">Each apartment appears in only one set.</text>
+    </g>
+  </g>
+</svg>

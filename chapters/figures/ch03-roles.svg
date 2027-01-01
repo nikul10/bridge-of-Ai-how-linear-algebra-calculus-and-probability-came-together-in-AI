@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title description">
+  <title id="title">Three roles for three sets of rows</title>
+  <desc id="description">Use training rows to fit candidate models A, B and C. Compare their errors on validation rows. Here B wins, so freeze the choice of B. Only then use the test rows to report the error of B once. The arrows run in one direction from training through validation to testing.</desc>
+  <rect width="1000" height="430" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" fill="#142e45" text-anchor="middle">
+    <g font-size="28" font-weight="bold">
+      <rect x="5" y="6" width="280" height="70" rx="10"/>
+      <rect x="360" y="6" width="280" height="70" rx="10" fill="#006963"/>
+      <rect x="715" y="6" width="280" height="70" rx="10" fill="#a44421"/>
+      <g fill="#ffffff">
+        <text x="145" y="51">Training rows</text>
+        <text x="500" y="51">Validation rows</text>
+        <text x="855" y="51">Test rows</text>
+      </g>
+    </g>
+    <g stroke-width="4" stroke="#607b8c" fill="none">
+      <path d="M145 76V110 M500 76V110 M855 76V110"/>
+      <path d="M285 214H339 M640 214H694"/>
+    </g>
+    <path fill="#607b8c" d="M135 106h20l-10 16z M490 106h20l-10 16z M845 106h20l-10 16z M337 204v20l17 -10z M692 204v20l17 -10z"/>
+    <g stroke-width="2">
+      <rect x="5" y="127" width="280" height="294" rx="13" fill="#f1f5f8" stroke="#b2c4d0"/>
+      <rect x="360" y="127" width="280" height="294" rx="13" fill="#edf7f5" stroke="#73a9a6"/>
+      <rect x="715" y="127" width="280" height="294" rx="13" fill="#fcf4ef" stroke="#dba78a"/>
+    </g>
+    <g font-size="29" font-weight="bold">
+      <g>
+        <circle cx="65" cy="214" r="32"/>
+        <circle cx="145" cy="214" r="32"/>
+        <circle cx="225" cy="214" r="32"/>
+      </g>
+      <g fill="#ffffff">
+        <text x="65" y="224">A</text>
+        <text x="145" y="224">B</text>
+        <text x="225" y="224">C</text>
+      </g>
+      <g stroke="#9bbeba" fill="#ffffff" stroke-width="2">
+        <circle cx="420" cy="214" r="32"/>
+        <circle cx="580" cy="214" r="32"/>
+      </g>
+      <g fill="#527373">
+        <text x="420" y="224">A</text>
+        <text x="580" y="224">C</text>
+      </g>
+      <circle cx="500" cy="214" r="32" fill="#006963"/>
+      <text x="500" y="224" fill="#ffffff">B</text>
+      <path d="M487 160l9 9 17 -19" fill="none" stroke="#006963" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M834 197v-15a21 21 0 0 1 42 0v15" stroke="#006963" stroke-width="8" fill="none"/>
+      <rect x="819" y="191" width="72" height="60" rx="10" fill="#006963"/>
+      <text x="855" y="231" fill="#ffffff">B</text>
+    </g>
+    <path d="M29 278H261 M383 278H617 M738 278H972" fill="none" stroke="#b2c4d0" stroke-width="2"/>
+    <g font-size="26">
+      <text x="145" y="330" font-weight="bold">Fit the three</text>
+      <text x="145" y="364">candidate models.</text>
+      <text x="500" y="315" font-weight="bold">Compare errors.</text>
+      <text x="500" y="349">Choose B and</text>
+      <text x="500" y="383">freeze the choice.</text>
+      <text x="855" y="330" font-weight="bold">Report B’s error</text>
+      <text x="855" y="364">on the test set once.</text>
+    </g>
+  </g>
+</svg>
