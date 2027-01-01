@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-labelledby="title description">
+  <title id="title">Four kinds of learning in a music app</title>
+  <desc id="description">An arrow points from each source of feedback to its task. Supervised learning predicts a skip using recorded skips or plays. Unsupervised learning groups tracks by how close their tempos are to group centers. In self-supervised learning the current tag is the input. The next tag supplies the training answer. Reinforcement learning chooses a track using rewards now and later.</desc>
+  <rect width="1000" height="470" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" fill="#142e45" font-size="25">
+    <rect x="4" y="5" width="992" height="65" rx="9" fill="#142e45"/>
+    <g fill="#ffffff" font-weight="bold">
+      <text x="23" y="46">Learning type</text>
+      <text x="279" y="46">Music app task</text>
+      <text x="640" y="46">Source of feedback</text>
+    </g>
+    <g stroke="#c8d8dd" stroke-width="2" fill="none">
+      <path d="M4 171H996 M4 270H996 M4 369H996 M4 467H996"/>
+    </g>
+    <g font-weight="bold">
+      <text x="23" y="131">Supervised</text>
+      <text x="23" y="230">Unsupervised</text>
+      <text x="23" y="329">Self-supervised</text>
+      <text x="23" y="428">Reinforcement</text>
+    </g>
+    <g fill="#e9f5f3">
+      <rect x="260" y="90" width="275" height="64" rx="9"/>
+      <rect x="260" y="189" width="275" height="64" rx="9"/>
+      <rect x="260" y="288" width="275" height="64" rx="9"/>
+      <rect x="260" y="387" width="275" height="64" rx="9"/>
+    </g>
+    <g fill="#006963" font-weight="bold">
+      <text x="279" y="131">Predict a skip</text>
+      <text x="279" y="230">Group tracks</text>
+      <text x="279" y="329">Predict the next tag</text>
+      <text x="279" y="428">Choose a track</text>
+    </g>
+    <g fill="#a44421">
+      <path d="M551 122l17 -11v9h49v4h-49v9z"/>
+      <path d="M551 221l17 -11v9h49v4h-49v9z"/>
+      <path d="M551 320l17 -11v9h49v4h-49v9z"/>
+      <path d="M551 419l17 -11v9h49v4h-49v9z"/>
+    </g>
+    <text x="640" y="131">A recorded skip or play</text>
+    <text x="640" y="214">How close each tempo is</text>
+    <text x="640" y="244">to its group center</text>
+    <text x="640" y="329">The next tag in a playlist</text>
+    <text x="640" y="428">Rewards now and later</text>
+  </g>
+</svg>

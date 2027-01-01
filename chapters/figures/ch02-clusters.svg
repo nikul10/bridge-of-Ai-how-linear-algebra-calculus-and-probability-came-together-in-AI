@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title description">
+  <title id="title">How 74 beats per minute changes groups during k-means clustering</title>
+  <desc id="description">Each line shows six tracks by tempo. Circles belong to the left group and diamonds to the right group. Downward pointers mark the centers. At centers of 60 and 74 beats per minute, 60 and 64 are on the left and 74, 100, 104 and 108 are on the right. Moving the centers to 62 and 96.5 moves 74 into the left group. At the final centers of 66 and 104, all tracks stay in their groups.</desc>
+  <rect width="1000" height="520" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="23" fill="#142e45">
+    <rect x="6" y="6" width="988" height="57" rx="10" fill="#f1f5f8"/>
+    <text x="25" y="43" font-size="26" font-weight="bold">Tempo (bpm)</text>
+    <circle cx="316" cy="35" r="10" fill="#006963"/>
+    <text x="338" y="43">Left group</text>
+    <path d="M550 22l13 13 -13 13 -13 -13Z" fill="#a44421"/>
+    <text x="574" y="43">Right group</text>
+    <path d="M815 24h24l-12 21Z"/>
+    <text x="851" y="43">Center</text>
+    <path d="M12 216H988 M12 364H988" stroke="#b2c4d0" stroke-width="2"/>
+    <g font-size="25" font-weight="bold">
+      <text x="25" y="162">1. Initial</text>
+      <text x="25" y="310">2. Updated</text>
+      <text x="25" y="458">3. Final</text>
+    </g>
+    <g text-anchor="middle">
+      <g transform="translate(0 154)">
+        <path d="M184 0H976" stroke="#142e45" stroke-width="3"/>
+        <circle cx="220" r="10" fill="#006963"/>
+        <circle cx="280" r="10" fill="#006963"/>
+        <path d="M430 -13l13 13 -13 13 -13 -13Z M820 -13l13 13 -13 13 -13 -13Z M880 -13l13 13 -13 13 -13 -13Z M940 -13l13 13 -13 13 -13 -13Z" fill="#a44421"/>
+        <text x="220" y="39">60</text><text x="280" y="39">64</text><text x="430" y="39">74</text>
+        <text x="820" y="39">100</text><text x="880" y="39">104</text><text x="940" y="39">108</text>
+        <path d="M208 -42h24l-12 21Z M418 -42h24l-12 21Z"/>
+        <g font-weight="bold">
+          <text x="220" y="-50">60</text><text x="430" y="-50">74</text>
+        </g>
+      </g>
+      <g transform="translate(0 302)">
+        <path d="M184 0H976" stroke="#142e45" stroke-width="3"/>
+        <circle cx="220" r="10" fill="#006963"/>
+        <circle cx="280" r="10" fill="#006963"/>
+        <circle cx="430" r="10" fill="#006963"/>
+        <path d="M820 -13l13 13 -13 13 -13 -13Z M880 -13l13 13 -13 13 -13 -13Z M940 -13l13 13 -13 13 -13 -13Z" fill="#a44421"/>
+        <text x="220" y="39">60</text><text x="280" y="39">64</text><text x="430" y="39">74</text>
+        <text x="820" y="39">100</text><text x="880" y="39">104</text><text x="940" y="39">108</text>
+        <path d="M238 -42h24l-12 21Z M755.5 -42h24l-12 21Z"/>
+        <g font-weight="bold">
+          <text x="250" y="-50">62</text><text x="767.5" y="-50">96.5</text>
+        </g>
+      </g>
+      <g transform="translate(0 450)">
+        <path d="M184 0H976" stroke="#142e45" stroke-width="3"/>
+        <circle cx="220" r="10" fill="#006963"/>
+        <circle cx="280" r="10" fill="#006963"/>
+        <circle cx="430" r="10" fill="#006963"/>
+        <path d="M820 -13l13 13 -13 13 -13 -13Z M880 -13l13 13 -13 13 -13 -13Z M940 -13l13 13 -13 13 -13 -13Z" fill="#a44421"/>
+        <text x="220" y="39">60</text><text x="280" y="39">64</text><text x="430" y="39">74</text>
+        <text x="820" y="39">100</text><text x="880" y="39">104</text><text x="940" y="39">108</text>
+        <path d="M298 -42h24l-12 21Z M868 -42h24l-12 21Z"/>
+        <g font-weight="bold">
+          <text x="310" y="-50">66</text><text x="880" y="-50">104</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

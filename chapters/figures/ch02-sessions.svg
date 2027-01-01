@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title description">
+  <title id="title">Rewards for two choices in a listening session</title>
+  <desc id="description">From Start, Familiar earns 2 and leads to Tired. Discovery earns 0 and leads to Curious. From Tired, Familiar earns 0 and Discovery earns 1. From Curious, Familiar earns 4 and Discovery earns 2. All second choices end the session.</desc>
+  <rect width="1000" height="490" fill="#ffffff"/>
+  <g stroke="#607b8c" fill="none" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M115 245H152V122H438 M152 245V368H438"/>
+    <path d="M581 122H612V59H880 M612 122V185H880 M581 368H612V305H880 M612 368V431H880"/>
+  </g>
+  <g fill="#607b8c">
+    <path d="M431 113l15 9 -15 9z M431 359l15 9 -15 9z M873 50l15 9 -15 9z M873 176l15 9 -15 9z M873 296l15 9 -15 9z M873 422l15 9 -15 9z"/>
+    <circle cx="152" cy="245" r="5"/>
+    <circle cx="612" cy="122" r="5"/>
+    <circle cx="612" cy="368" r="5"/>
+  </g>
+  <g font-family="Liberation Sans, sans-serif" font-weight="bold" font-size="26">
+    <g fill="#142e45">
+      <rect x="4" y="205" width="112" height="80" rx="13"/>
+      <rect x="448" y="82" width="134" height="80" rx="13"/>
+      <rect x="448" y="328" width="134" height="80" rx="13"/>
+    </g>
+    <g fill="#ffffff" text-anchor="middle">
+      <text x="60" y="254">Start</text>
+      <text x="515" y="131">Tired</text>
+      <text x="515" y="377">Curious</text>
+    </g>
+    <g fill="#f1f5f8" stroke="#b2c4d0" stroke-width="2">
+      <rect x="890" y="21" width="105" height="76" rx="13"/>
+      <rect x="890" y="147" width="105" height="76" rx="13"/>
+      <rect x="890" y="267" width="105" height="76" rx="13"/>
+      <rect x="890" y="393" width="105" height="76" rx="13"/>
+    </g>
+    <g fill="#142e45" text-anchor="middle">
+      <text x="942" y="68">End</text>
+      <text x="942" y="194">End</text>
+      <text x="942" y="314">End</text>
+      <text x="942" y="440">End</text>
+    </g>
+    <g fill="#edf7f5" stroke="#73a9a6" stroke-width="2">
+      <rect x="186" y="90" width="213" height="64" rx="10"/>
+      <rect x="637" y="27" width="213" height="64" rx="10"/>
+      <rect x="637" y="273" width="213" height="64" rx="10"/>
+    </g>
+    <g fill="#fcf4ef" stroke="#dba78a" stroke-width="2">
+      <rect x="186" y="336" width="213" height="64" rx="10"/>
+      <rect x="637" y="153" width="213" height="64" rx="10"/>
+      <rect x="637" y="399" width="213" height="64" rx="10"/>
+    </g>
+    <g fill="#006963">
+      <text x="202" y="131">Familiar</text>
+      <text x="653" y="68">Familiar</text>
+      <text x="653" y="314">Familiar</text>
+      <g text-anchor="middle">
+        <text x="365" y="131">+2</text>
+        <text x="816" y="68">0</text>
+        <text x="816" y="314">+4</text>
+      </g>
+    </g>
+    <g fill="#a44421">
+      <text x="202" y="377">Discovery</text>
+      <text x="653" y="194">Discovery</text>
+      <text x="653" y="440">Discovery</text>
+      <g text-anchor="middle">
+        <text x="365" y="377">0</text>
+        <text x="816" y="194">+1</text>
+        <text x="816" y="440">+2</text>
+      </g>
+    </g>
+  </g>
+</svg>

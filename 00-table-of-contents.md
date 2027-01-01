@@ -7,7 +7,7 @@
 | Chapter | Topic | Learning goal |
 |:--:|:--|:--|
 | 01 | [Features, Labels, Parameters, and Predictions](chapters/01-features-labels-parameters-and-predictions.md) · [PDF](chapters/01-features-labels-parameters-and-predictions.pdf) | Predict rent from floor area, identify the learned numbers, and compare the estimate with actual rent. |
-| 02 | Supervised, Unsupervised, Self-Supervised, and Reinforcement Learning | Use four music app tasks to explain where each kind of learning gets its feedback. |
+| 02 | [Supervised, Unsupervised, Self-Supervised, and Reinforcement Learning](chapters/02-four-types-of-machine-learning.md) · [PDF](chapters/02-four-types-of-machine-learning.pdf) | Use four music app tasks to explain where each kind of learning gets its feedback. |
 | 03 | Training, Validation, and Test Splits | Split rental listings so the same apartment never appears on both sides of an evaluation. |
 | 04 | Linear Regression | Derive the slope and intercept of the line that minimizes the sum of squared errors. |
 | 05 | The Training Loop | Build a loop that predicts rent, measures error, and updates the line using derivatives. |
