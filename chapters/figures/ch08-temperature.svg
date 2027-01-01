@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-labelledby="title description">
+  <title id="title">Temperature changes the probabilities while Billing stays first</title>
+  <desc id="description">Divide the scores ln 4, zero and zero by the positive temperature T before applying softmax. At T equal to one half, Billing has probability 16 over 18, Access and Delivery each have 1 over 18. At T equal to one, the three probabilities are 4 over 6, 1 over 6 and 1 over 6. At T equal to two, they are one half, one quarter and one quarter.</desc>
+  <rect width="1000" height="550" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="25" fill="#142e45">
+    <text x="10" y="32" font-size="27" font-weight="bold">Predicted probability</text>
+    <text x="990" y="32" text-anchor="end">Divide scores (ln 4, 0, 0) by <tspan font-style="italic">T</tspan> before softmax.</text>
+    <!-- y = 432 - 324p. At each temperature, bar order is Billing, Access, Delivery. -->
+    <rect x="378" y="57" width="306" height="375" fill="#f0f8f7"/>
+    <g text-anchor="middle" font-size="26" font-weight="bold">
+      <text x="225" y="88"><tspan font-style="italic">T</tspan> = 0.5</text>
+      <text x="531" y="88"><tspan font-style="italic">T</tspan> = 1</text>
+      <text x="837" y="88"><tspan font-style="italic">T</tspan> = 2</text>
+    </g>
+    <path d="M72 108H990 M72 189H990 M72 270H990 M72 351H990" fill="none" stroke="#cfdee1" stroke-width="1.8"/>
+    <g text-anchor="end" font-size="23">
+      <text x="56" y="116">1</text>
+      <text x="56" y="197">0.75</text>
+      <text x="56" y="278">0.50</text>
+      <text x="56" y="359">0.25</text>
+      <text x="56" y="440">0</text>
+    </g>
+    <g fill="#006963">
+      <rect x="97" y="144" width="64" height="288"/>
+      <rect x="403" y="216" width="64" height="216"/>
+      <rect x="709" y="270" width="64" height="162"/>
+    </g>
+    <g fill="#a44421">
+      <rect x="193" y="414" width="64" height="18"/>
+      <rect x="499" y="378" width="64" height="54"/>
+      <rect x="805" y="351" width="64" height="81"/>
+    </g>
+    <rect x="289" y="414" width="64" height="18"/>
+    <rect x="595" y="378" width="64" height="54"/>
+    <rect x="901" y="351" width="64" height="81"/>
+    <path d="M72 108V432H990" fill="none" stroke="#142e45" stroke-width="2"/>
+    <g text-anchor="middle" font-size="24" font-weight="bold">
+      <text x="129" y="134" fill="#006963">16/18</text>
+      <text x="225" y="404" fill="#a44421">1/18</text>
+      <text x="321" y="404">1/18</text>
+      <text x="435" y="206" fill="#006963">4/6</text>
+      <text x="531" y="368" fill="#a44421">1/6</text>
+      <text x="627" y="368">1/6</text>
+      <text x="741" y="260" fill="#006963">2/4</text>
+      <text x="837" y="341" fill="#a44421">1/4</text>
+      <text x="933" y="341">1/4</text>
+    </g>
+    <g text-anchor="middle" font-size="22">
+      <text x="129" y="466">Billing</text>
+      <text x="225" y="466">Access</text>
+      <text x="321" y="466">Delivery</text>
+      <text x="435" y="466">Billing</text>
+      <text x="531" y="466">Access</text>
+      <text x="627" y="466">Delivery</text>
+      <text x="741" y="466">Billing</text>
+      <text x="837" y="466">Access</text>
+      <text x="933" y="466">Delivery</text>
+    </g>
+    <path d="M12 489H988" stroke="#cfdee1" stroke-width="2"/>
+    <text x="500" y="529" text-anchor="middle">Higher temperatures bring the probabilities closer together. <tspan font-weight="bold">Billing stays first.</tspan></text>
+  </g>
+</svg>
