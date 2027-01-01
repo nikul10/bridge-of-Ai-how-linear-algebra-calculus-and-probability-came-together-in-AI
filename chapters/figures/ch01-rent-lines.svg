@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="476" viewBox="0 0 1000 476" role="img" aria-labelledby="title description">
+  <title id="title">Monthly rent predictions with and without included parking</title>
+  <desc id="description">The horizontal axis is floor area from 30 to 70 square meters. Both lines climb by 12 dollars per square meter. The solid line with parking runs 80 dollars above the dashed line without parking. At 50 square meters, the predicted rents are 980 and 900 dollars per month.</desc>
+  <rect width="1000" height="476" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="22" fill="#142e45">
+    <text x="6" y="32" font-size="24" font-weight="bold">Monthly rent ($)</text>
+    <path d="M348 24H414" stroke="#006963" stroke-width="5"/>
+    <text x="428" y="32" fill="#006963" font-weight="bold">With parking</text>
+    <path d="M676 24H742" stroke="#142e45" stroke-width="5" stroke-dasharray="14 8"/>
+    <text x="756" y="32" font-weight="bold">Without parking</text>
+    <!-- x = 90 + 21.4 * (area - 30), y = 390 - 0.475 * (rent - 600). -->
+    <g stroke-width="1.5" fill="none">
+      <path d="M90 105H946 M90 200H946 M90 295H946 M304 60V390 M732 60V390 M946 60V390" stroke="#d6e0e5"/>
+      <path d="M518 60V390" stroke="#9daeb7" stroke-dasharray="6 6"/>
+      <path d="M90 60V390H946 M90 390v7 M304 390v7 M518 390v7 M732 390v7 M946 390v7" stroke="#142e45" stroke-width="2"/>
+    </g>
+    <g text-anchor="end">
+      <text x="73" y="113">1,200</text>
+      <text x="73" y="208">1,000</text>
+      <text x="73" y="303">800</text>
+      <text x="73" y="398">600</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="90" y="425">30</text>
+      <text x="304" y="425">40</text>
+      <text x="518" y="425" font-weight="bold">50</text>
+      <text x="732" y="425">60</text>
+      <text x="946" y="425">70</text>
+      <text x="518" y="464" font-size="24" font-weight="bold">Floor area (m²)</text>
+    </g>
+    <path d="M90 323.5L946 95.5" fill="none" stroke="#006963" stroke-width="5"/>
+    <path d="M90 361.5L946 133.5" fill="none" stroke="#142e45" stroke-width="5" stroke-dasharray="14 8"/>
+    <path d="M518 209.5V247.5" stroke="#a44421" stroke-width="4"/>
+    <circle cx="518" cy="209.5" r="8" fill="#006963" stroke="#ffffff" stroke-width="2.5"/>
+    <circle cx="518" cy="247.5" r="8" fill="#142e45" stroke="#ffffff" stroke-width="2.5"/>
+    <g font-weight="bold" font-size="25">
+      <text x="499" y="194" text-anchor="end" fill="#006963">$980</text>
+      <text x="537" y="277">$900</text>
+      <text x="531" y="226" fill="#a44421" font-size="22">$80</text>
+    </g>
+  </g>
+</svg>

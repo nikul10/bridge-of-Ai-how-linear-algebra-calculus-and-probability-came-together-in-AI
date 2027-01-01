@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="424" viewBox="0 0 1000 424" role="img" aria-labelledby="title description">
+  <title id="title">Predict rent at listing time and compare it with the signed rent later</title>
+  <desc id="description">The listing gives an area of 50 square meters and included parking, coded as 1. A rule adds a base of 300 dollars, 12 dollars per square meter, and 80 dollars for parking. Its estimate is 980 dollars per month. The signed rent of 1,000 dollars enters only the later comparison. The estimate is 20 dollars too low.</desc>
+  <rect width="1000" height="424" fill="#ffffff"/>
+  <g stroke="#142e45" stroke-width="3.5" fill="#142e45">
+    <path d="M282 114H332 M660 114H710 M282 337H332 M856 224V251" fill="none"/>
+    <path d="M330 107L340 114L330 121Z M708 107L718 114L708 121Z M330 330L340 337L330 344Z M849 249L856 259L863 249Z"/>
+  </g>
+  <g font-family="Liberation Sans, sans-serif" font-size="23" fill="#142e45">
+    <g>
+      <rect x="6" y="6" width="276" height="218" rx="12" fill="#f1f5f8" stroke="#b2c4d0" stroke-width="2"/>
+      <text x="27" y="45" font-weight="bold" font-size="26">Listing details</text>
+      <path d="M27 64H261" stroke="#b2c4d0" stroke-width="2"/>
+      <text x="27" y="112">Floor area</text>
+      <text x="27" y="174">Parking</text>
+      <g text-anchor="end" font-weight="bold">
+        <text x="261" y="112">50 m²</text>
+        <text x="261" y="174">Yes (1)</text>
+      </g>
+    </g>
+    <g>
+      <rect x="344" y="6" width="316" height="218" rx="12" fill="#edf7f5" stroke="#73a9a6" stroke-width="2"/>
+      <text x="365" y="45" font-weight="bold" font-size="26" fill="#006963">Shared rent rule</text>
+      <path d="M365 64H639" stroke="#73a9a6" stroke-width="2"/>
+      <text x="365" y="105">Base</text>
+      <text x="365" y="149">Floor area</text>
+      <text x="365" y="193">Parking</text>
+      <g font-weight="bold" text-anchor="end" fill="#006963">
+        <text x="639" y="105">$300</text>
+        <text x="639" y="149">$12 per m²</text>
+        <text x="639" y="193">$80 if yes</text>
+      </g>
+    </g>
+    <g fill="#ffffff" text-anchor="middle">
+      <rect x="722" y="6" width="272" height="218" rx="12" fill="#006963"/>
+      <text x="858" y="51" font-weight="bold" font-size="26">Estimated rent</text>
+      <text x="858" y="138" font-size="59" font-weight="bold">$980</text>
+      <text x="858" y="184">per month</text>
+    </g>
+    <g text-anchor="middle">
+      <rect x="6" y="265" width="276" height="153" rx="12" fill="#fcf4ef" stroke="#dba78a" stroke-width="2"/>
+      <text x="144" y="303" fill="#a44421" font-weight="bold" font-size="25">Rent on the lease</text>
+      <text x="144" y="361" fill="#a44421" font-size="47" font-weight="bold">$1,000</text>
+      <text x="144" y="397">per month</text>
+    </g>
+    <g>
+      <rect x="344" y="265" width="650" height="153" rx="12" fill="#ffffff" stroke="#b2c4d0" stroke-width="2"/>
+      <text x="366" y="307" font-size="26" font-weight="bold">Compare after signing</text>
+      <text x="366" y="372" font-size="27" font-weight="bold"><tspan fill="#a44421">$1,000</tspan> − <tspan fill="#006963">$980</tspan> = $20</text>
+      <text x="962" y="372" font-size="25" text-anchor="end">The estimate is $20 too low.</text>
+    </g>
+  </g>
+</svg>
