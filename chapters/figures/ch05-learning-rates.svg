@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title description">
+  <title id="title">Three learning rates, three paths toward or around a slope of 120</title>
+  <desc id="description">Each panel follows a slope in dollars per 10 square meters from zero through six updates. A dashed horizontal line marks the optimum of 120. At a rate of 0.25 the slope rises through 60, 90, 105, 112.5, 116.25 and 118.125. At 0.75 it alternates through 180, 90, 135, 112.5, 123.75 and 118.125. At 1.00 it alternates between 240 and 0 without getting closer.</desc>
+  <rect width="1000" height="500" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="23" fill="#142e45">
+    <text x="12" y="31" font-size="25" font-weight="bold">Slope <tspan font-style="italic">c</tspan> (dollars per 10 m²)</text>
+    <path d="M680 23H762" stroke="#526780" stroke-width="3" stroke-dasharray="10 6"/>
+    <text x="776" y="31">Optimal slope = 120</text>
+    <g text-anchor="end">
+      <text x="57" y="428">0</text>
+      <text x="57" y="356">60</text>
+      <text x="57" y="284">120</text>
+      <text x="57" y="212">180</text>
+      <text x="57" y="140">240</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="525" y="490" font-size="24" font-weight="bold">Completed updates <tspan font-style="italic">k</tspan></text>
+    </g>
+    <!-- All panels share scales. Each step is 45 pixels, and y = 420 - 1.2 c. -->
+    <g transform="translate(75 0)" text-anchor="middle">
+      <rect x="-12" y="48" width="294" height="66" rx="9" fill="#e9f5f3"/>
+      <text x="135" y="75" fill="#006963" font-size="24" font-weight="bold">Rate 0.25</text>
+      <text x="135" y="102" fill="#006963">Steady approach</text>
+      <g fill="none">
+        <path d="M0 132H270 M0 204H270 M0 348H270" stroke="#d6e0e5" stroke-width="1.8"/>
+        <path d="M0 276H270" stroke="#526780" stroke-width="3" stroke-dasharray="10 6"/>
+        <path d="M0 125V420H276 M0 420v7 M45 420v7 M90 420v7 M135 420v7 M180 420v7 M225 420v7 M270 420v7" stroke="#142e45" stroke-width="2"/>
+      </g>
+      <text x="0" y="453">0</text><text x="45" y="453">1</text><text x="90" y="453">2</text><text x="135" y="453">3</text><text x="180" y="453">4</text><text x="225" y="453">5</text><text x="270" y="453">6</text>
+      <polyline points="0,420 45,348 90,312 135,294 180,285 225,280.5 270,278.25" fill="none" stroke="#006963" stroke-width="4.5" stroke-linejoin="round"/>
+      <g fill="#006963" stroke="#ffffff" stroke-width="2">
+        <circle cx="0" cy="420" r="7.5"/>
+        <circle cx="45" cy="348" r="7.5"/>
+        <circle cx="90" cy="312" r="7.5"/>
+        <circle cx="135" cy="294" r="7.5"/>
+        <circle cx="180" cy="285" r="7.5"/>
+        <circle cx="225" cy="280.5" r="7.5"/>
+        <circle cx="270" cy="278.25" r="7.5"/>
+      </g>
+    </g>
+    <g transform="translate(390 0)" text-anchor="middle">
+      <rect x="-12" y="48" width="294" height="66" rx="9" fill="#edf2f8"/>
+      <text x="135" y="75" fill="#142e45" font-size="24" font-weight="bold">Rate 0.75</text>
+      <text x="135" y="102" fill="#142e45">Shrinking oscillations</text>
+      <g fill="none">
+        <path d="M0 132H270 M0 204H270 M0 348H270" stroke="#d6e0e5" stroke-width="1.8"/>
+        <path d="M0 276H270" stroke="#526780" stroke-width="3" stroke-dasharray="10 6"/>
+        <path d="M0 125V420H276 M0 420v7 M45 420v7 M90 420v7 M135 420v7 M180 420v7 M225 420v7 M270 420v7" stroke="#142e45" stroke-width="2"/>
+      </g>
+      <text x="0" y="453">0</text><text x="45" y="453">1</text><text x="90" y="453">2</text><text x="135" y="453">3</text><text x="180" y="453">4</text><text x="225" y="453">5</text><text x="270" y="453">6</text>
+      <polyline points="0,420 45,204 90,312 135,258 180,285 225,271.5 270,278.25" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linejoin="round"/>
+      <g fill="#142e45" stroke="#ffffff" stroke-width="2">
+        <circle cx="0" cy="420" r="7.5"/>
+        <circle cx="45" cy="204" r="7.5"/>
+        <circle cx="90" cy="312" r="7.5"/>
+        <circle cx="135" cy="258" r="7.5"/>
+        <circle cx="180" cy="285" r="7.5"/>
+        <circle cx="225" cy="271.5" r="7.5"/>
+        <circle cx="270" cy="278.25" r="7.5"/>
+      </g>
+    </g>
+    <g transform="translate(705 0)" text-anchor="middle">
+      <rect x="-12" y="48" width="294" height="66" rx="9" fill="#fcf4ef"/>
+      <text x="135" y="75" fill="#a44421" font-size="24" font-weight="bold">Rate 1.00</text>
+      <text x="135" y="102" fill="#a44421">Persistent oscillations</text>
+      <g fill="none">
+        <path d="M0 132H270 M0 204H270 M0 348H270" stroke="#d6e0e5" stroke-width="1.8"/>
+        <path d="M0 276H270" stroke="#526780" stroke-width="3" stroke-dasharray="10 6"/>
+        <path d="M0 125V420H276 M0 420v7 M45 420v7 M90 420v7 M135 420v7 M180 420v7 M225 420v7 M270 420v7" stroke="#142e45" stroke-width="2"/>
+      </g>
+      <text x="0" y="453">0</text><text x="45" y="453">1</text><text x="90" y="453">2</text><text x="135" y="453">3</text><text x="180" y="453">4</text><text x="225" y="453">5</text><text x="270" y="453">6</text>
+      <polyline points="0,420 45,132 90,420 135,132 180,420 225,132 270,420" fill="none" stroke="#a44421" stroke-width="4.5" stroke-linejoin="round"/>
+      <g fill="#a44421" stroke="#ffffff" stroke-width="2">
+        <circle cx="0" cy="420" r="7.5"/>
+        <circle cx="45" cy="132" r="7.5"/>
+        <circle cx="90" cy="420" r="7.5"/>
+        <circle cx="135" cy="132" r="7.5"/>
+        <circle cx="180" cy="420" r="7.5"/>
+        <circle cx="225" cy="132" r="7.5"/>
+        <circle cx="270" cy="420" r="7.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

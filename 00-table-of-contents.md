@@ -10,7 +10,7 @@
 | 02 | [Supervised, Unsupervised, Self-Supervised, and Reinforcement Learning](chapters/02-four-types-of-machine-learning.md) · [PDF](chapters/02-four-types-of-machine-learning.pdf) | Use four music app tasks to explain where each kind of learning gets its feedback. |
 | 03 | [Training, Validation, and Test Splits](chapters/03-training-validation-and-test-splits.md) · [PDF](chapters/03-training-validation-and-test-splits.pdf) | Split rental listings so the same apartment never appears on both sides of an evaluation. |
 | 04 | [Linear Regression](chapters/04-linear-regression.md) · [PDF](chapters/04-linear-regression.pdf) | Derive the slope and intercept of the line that minimizes the sum of squared errors. |
-| 05 | The Training Loop | Build a loop that predicts rent, measures error, and updates the line using derivatives. |
+| 05 | [The Training Loop](chapters/05-the-training-loop.md) · [PDF](chapters/05-the-training-loop.pdf) | Build a loop that predicts rent, measures error, and updates the line using derivatives. |
 
 ### Stage 2 · Losses
 

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title description">
+  <title id="title">Training a rent model and checking its predictions on separate leases</title>
+  <desc id="description">The current line predicts rents from floor areas in a training batch. Compare its predictions with recorded rents. Compute how sensitive the error score is to each setting. Update both settings together. Use the updated line as the current line for another step. A separate validation branch checks the updated line on separate leases without computing gradients or changing either setting.</desc>
+  <rect width="1000" height="490" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="24" fill="#142e45" text-anchor="middle">
+    <g font-weight="bold">
+      <rect x="6" y="6" width="988" height="69" rx="10" fill="#f1f5f8" stroke="#b2c4d0" stroke-width="2"/>
+      <text x="131" y="49" font-size="26">Training batch</text>
+      <path d="M256 15V66 M659 15V66" stroke="#b2c4d0" stroke-width="2"/>
+      <text x="474" y="49">Floor areas</text>
+      <text x="837" y="49">Recorded rents</text>
+    </g>
+    <path d="M474 76V105 M837 76V105 M256 163H305 M633 163H667 M837 215V259 M680 318H646 M316 318H269 M87 266V221" fill="none" stroke="#607b8c" stroke-width="4"/>
+    <path d="M464 99h20l-10 15z M827 99h20l-10 15z M298 153v20l15 -10z M662 153v20l15 -10z M827 249h20l-10 15z M653 308v20l-15 -10z M277 308v20l-15 -10z M77 233h20l-10 -15z" fill="#607b8c"/>
+    <text x="148" y="249" font-size="22" font-weight="bold">Repeat</text>
+    <rect x="6" y="117" width="250" height="97" rx="10"/>
+    <rect x="6" y="267" width="250" height="103" rx="10"/>
+    <g fill="#ffffff" font-weight="bold" font-size="26">
+      <text x="131" y="175">Current line</text>
+      <text x="131" y="328">Updated line</text>
+    </g>
+    <g fill="#edf7f5" stroke="#73a9a6" stroke-width="2">
+      <rect x="317" y="117" width="316" height="97" rx="10"/>
+      <rect x="680" y="117" width="314" height="97" rx="10"/>
+      <rect x="680" y="267" width="314" height="103" rx="10"/>
+      <rect x="317" y="267" width="316" height="103" rx="10"/>
+    </g>
+    <g fill="#006963" font-weight="bold" font-size="25">
+      <text x="475" y="155">1. Predict rents</text>
+      <text x="837" y="155">2. Score the errors</text>
+      <text x="837" y="297">3. Compute gradients</text>
+      <text x="475" y="297">4. Update the line</text>
+    </g>
+    <g font-size="23">
+      <text x="475" y="191">Apply the line to each area.</text>
+      <text x="837" y="191">Compare with actual rents.</text>
+      <text x="837" y="330">How does each setting</text>
+      <text x="837" y="356">affect the score?</text>
+      <text x="475" y="330">Change both settings</text>
+      <text x="475" y="356">in one step.</text>
+    </g>
+    <path d="M131 370V401" fill="none" stroke="#a44421" stroke-width="4"/>
+    <path d="M121 393h20l-10 15z" fill="#a44421"/>
+    <rect x="6" y="412" width="988" height="72" rx="10" fill="#fcf4ef" stroke="#dba78a" stroke-width="2"/>
+    <path d="M256 422V474" stroke="#dba78a" stroke-width="2"/>
+    <text x="131" y="457" fill="#a44421" font-size="26" font-weight="bold">Validation</text>
+    <text x="625" y="442">Check the updated line on separate leases.</text>
+    <text x="625" y="472">No gradients or updates.</text>
+  </g>
+</svg>

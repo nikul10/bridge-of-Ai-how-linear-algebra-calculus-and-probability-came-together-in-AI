@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title description">
+  <title id="title">How the rent line changes from its starting position to the least-squares limit</title>
+  <desc id="description">Monthly rents at 30, 40, 50, 60 and 70 square meters are 700, 760, 860, 1,000 and 1,180 dollars. The starting line predicts 800 dollars at every area. After one update, the line predicts 825 dollars at 50 square meters and rises 60 dollars per 10 square meters. The least-squares limit predicts 900 dollars at 50 square meters and rises 120 dollars per 10 square meters.</desc>
+  <rect width="1000" height="490" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="22" fill="#142e45">
+    <g font-weight="bold">
+      <text x="6" y="31" font-size="24">Monthly rent ($)</text>
+      <circle cx="225" cy="23" r="7"/>
+      <text x="241" y="31">Observed</text>
+      <path d="M371 23H421" stroke="#a44421" stroke-width="4.5" stroke-dasharray="5 6"/>
+      <text x="431" y="31" fill="#a44421">Start</text>
+      <path d="M512 23H564" stroke="#4b65a4" stroke-width="4.5" stroke-dasharray="15 6"/>
+      <text x="575" y="31" fill="#4b65a4">One update</text>
+      <path d="M726 23H768" stroke="#006963" stroke-width="4.5"/>
+      <text x="779" y="31" fill="#006963">Least-squares limit</text>
+    </g>
+    <!-- Pixel coordinates: x = 155 + 18.8 * (area - 30), y = 405 - 0.58 * (rent - 600). -->
+    <g stroke-width="1.5" fill="none">
+      <path d="M95 57H967 M95 115H967 M95 173H967 M95 231H967 M95 289H967 M95 347H967" stroke="#d6e0e5"/>
+      <path d="M155 57V405 M343 57V405 M531 57V405 M719 57V405 M907 57V405" stroke="#d6e0e5" stroke-dasharray="6 6"/>
+      <path d="M95 57V405H967 M155 405v7 M343 405v7 M531 405v7 M719 405v7 M907 405v7" stroke="#142e45" stroke-width="2"/>
+    </g>
+    <g text-anchor="end">
+      <text x="76" y="65">1,200</text>
+      <text x="76" y="123">1,100</text>
+      <text x="76" y="181">1,000</text>
+      <text x="76" y="239">900</text>
+      <text x="76" y="297">800</text>
+      <text x="76" y="355">700</text>
+      <text x="76" y="413">600</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="155" y="440">30</text>
+      <text x="343" y="440">40</text>
+      <text x="531" y="440">50</text>
+      <text x="719" y="440">60</text>
+      <text x="907" y="440">70</text>
+      <text x="531" y="478" font-size="24" font-weight="bold">Floor area (m²)</text>
+    </g>
+    <g stroke-width="4.5" fill="none">
+      <path d="M155 289H907" stroke="#a44421" stroke-dasharray="5 6"/>
+      <path d="M155 344.1L907 204.9" stroke="#4b65a4" stroke-dasharray="15 6"/>
+      <path d="M155 370.2L907 91.8" stroke="#006963"/>
+    </g>
+    <g stroke="#ffffff" stroke-width="1.6">
+      <circle cx="155" cy="347" r="7.5"/>
+      <circle cx="343" cy="312.2" r="7.5"/>
+      <circle cx="531" cy="254.2" r="7.5"/>
+      <circle cx="719" cy="173" r="7.5"/>
+      <circle cx="907" cy="68.6" r="7.5"/>
+    </g>
+  </g>
+</svg>
