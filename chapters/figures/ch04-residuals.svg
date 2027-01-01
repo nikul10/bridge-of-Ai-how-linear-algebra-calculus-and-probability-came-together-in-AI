@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title description">
+  <title id="title">Signed monthly rent residuals by floor area</title>
+  <desc id="description">At 30, 40, 50, 60 and 70 square meters the observed rent minus the predicted rent is respectively plus 40, minus 20, minus 40, minus 20 and plus 40 dollars per month. The residuals are positive at the two ends and negative in the middle.</desc>
+  <rect width="1000" height="490" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="22" fill="#142e45">
+    <text x="6" y="31" font-size="24" font-weight="bold">Monthly rent residual ($)</text>
+    <text x="967" y="31" text-anchor="end">Observed rent minus predicted rent</text>
+    <!-- Pixel coordinates: x = 155 + 18.8 * (area - 30), y = 231 - 3 * residual. -->
+    <g stroke-width="1.5" fill="none">
+      <path d="M95 111H967 M95 171H967 M95 291H967 M95 351H967" stroke="#d6e0e5"/>
+      <path d="M155 57V405 M343 57V405 M531 57V405 M719 57V405 M907 57V405" stroke="#d6e0e5" stroke-dasharray="6 6"/>
+      <path d="M95 57V405H967 M155 405v7 M343 405v7 M531 405v7 M719 405v7 M907 405v7" stroke="#142e45" stroke-width="2"/>
+      <path d="M95 231H967" stroke="#142e45" stroke-width="3.5"/>
+    </g>
+    <g text-anchor="end">
+      <text x="76" y="119">+40</text>
+      <text x="76" y="179">+20</text>
+      <text x="76" y="239" font-weight="bold">0</text>
+      <text x="76" y="299">−20</text>
+      <text x="76" y="359">−40</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="155" y="440">30</text>
+      <text x="343" y="440">40</text>
+      <text x="531" y="440">50</text>
+      <text x="719" y="440">60</text>
+      <text x="907" y="440">70</text>
+      <text x="531" y="478" font-size="24" font-weight="bold">Floor area (m²)</text>
+    </g>
+    <g font-size="26" font-weight="bold" text-anchor="middle">
+      <g fill="#006963">
+        <path d="M155 231V111 M907 231V111" stroke="#006963" stroke-width="6"/>
+        <circle cx="155" cy="111" r="9"/>
+        <circle cx="907" cy="111" r="9"/>
+        <text x="155" y="88">+40</text>
+        <text x="907" y="88">+40</text>
+      </g>
+      <g fill="#a44421">
+        <path d="M343 231V291 M531 231V351 M719 231V291" stroke="#a44421" stroke-width="6"/>
+        <circle cx="343" cy="291" r="9"/>
+        <circle cx="531" cy="351" r="9"/>
+        <circle cx="719" cy="291" r="9"/>
+        <text x="343" y="331">−20</text>
+        <text x="531" y="391">−40</text>
+        <text x="719" y="331">−20</text>
+      </g>
+    </g>
+  </g>
+</svg>

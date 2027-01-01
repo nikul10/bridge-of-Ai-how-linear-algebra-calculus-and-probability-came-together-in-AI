@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title description">
+  <title id="title">Fitted and observed monthly rents for five apartments</title>
+  <desc id="description">Floor areas of 30, 40, 50, 60 and 70 square meters have observed rents of 700, 760, 860, 1,000 and 1,180 dollars per month. The fitted line gives 660, 780, 900, 1,020 and 1,140 dollars. Each vertical segment connects a prediction to its observation. At 50 square meters the line predicts 40 dollars too much.</desc>
+  <rect width="1000" height="490" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="22" fill="#142e45">
+    <g font-weight="bold">
+      <text x="6" y="31" font-size="24">Monthly rent ($)</text>
+      <circle cx="306" cy="23" r="5.8"/>
+      <text x="323" y="31">Observed rent</text>
+      <path d="M535 23H585" stroke="#006963" stroke-width="4.5"/>
+      <text x="596" y="31" fill="#006963">Fitted line</text>
+      <path d="M786 11V35" stroke="#a44421" stroke-width="6"/>
+      <text x="802" y="31" fill="#a44421">Residual</text>
+    </g>
+    <!-- Pixel coordinates: x = 155 + 18.8 * (area - 30), y = 405 - 0.58 * (rent - 600). -->
+    <g stroke-width="1.5" fill="none">
+      <path d="M95 57H967 M95 115H967 M95 173H967 M95 231H967 M95 289H967 M95 347H967" stroke="#d6e0e5"/>
+      <path d="M155 57V405 M343 57V405 M531 57V405 M719 57V405 M907 57V405" stroke="#d6e0e5" stroke-dasharray="6 6"/>
+      <path d="M95 57V405H967 M155 405v7 M343 405v7 M531 405v7 M719 405v7 M907 405v7" stroke="#142e45" stroke-width="2"/>
+    </g>
+    <g text-anchor="end">
+      <text x="76" y="65">1,200</text>
+      <text x="76" y="123">1,100</text>
+      <text x="76" y="181">1,000</text>
+      <text x="76" y="239">900</text>
+      <text x="76" y="297">800</text>
+      <text x="76" y="355">700</text>
+      <text x="76" y="413">600</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="155" y="440">30</text>
+      <text x="343" y="440">40</text>
+      <text x="531" y="440" font-weight="bold">50</text>
+      <text x="719" y="440">60</text>
+      <text x="907" y="440">70</text>
+      <text x="531" y="478" font-size="24" font-weight="bold">Floor area (m²)</text>
+    </g>
+    <path d="M155 370.2L907 91.8" fill="none" stroke="#006963" stroke-width="4.5"/>
+    <path d="M155 370.2V347 M343 300.6V312.2 M531 231V254.2 M719 161.4V173 M907 91.8V68.6" stroke="#a44421" stroke-width="6"/>
+    <g stroke="#ffffff" stroke-width="0.8">
+      <circle cx="155" cy="347" r="5.8"/>
+      <circle cx="343" cy="312.2" r="5.8"/>
+      <circle cx="531" cy="254.2" r="5.8"/>
+      <circle cx="719" cy="173" r="5.8"/>
+      <circle cx="907" cy="68.6" r="5.8"/>
+    </g>
+    <g font-size="24" font-weight="bold">
+      <text x="515" y="219" text-anchor="end" fill="#006963">$900</text>
+      <text x="515" y="282" text-anchor="end">$860</text>
+      <path d="M543 231h11v23.2h-11 M554 242.6h12" fill="none" stroke="#a44421" stroke-width="2.5"/>
+      <text x="576" y="251" fill="#a44421">$40 too high</text>
+    </g>
+  </g>
+</svg>
