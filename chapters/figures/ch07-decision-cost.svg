@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title description">
+  <title id="title">Choosing between inbox delivery and quarantine by expected cost</title>
+  <desc id="description">The horizontal axis shows the calibrated probability of spam from zero to one. Delivering to the inbox has an expected cost of p, while quarantining has an expected cost of four times one minus p. At a spam probability of 0.80 both actions cost 0.80 units in expectation. Deliver to the inbox below that threshold. Quarantine at the tie and above it.</desc>
+  <rect width="1000" height="500" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="23" fill="#142e45">
+    <text x="12" y="32" font-size="25" font-weight="bold">Expected cost (units)</text>
+    <g font-size="24">
+      <path d="M322 24H390" stroke="#006963" stroke-width="5.5"/>
+      <text x="405" y="32" fill="#006963">Inbox cost = <tspan font-style="italic">p</tspan></text>
+      <path d="M609 24H677" stroke="#a44421" stroke-width="5.5" stroke-dasharray="16 8"/>
+      <text x="692" y="32" fill="#a44421">Quarantine cost = 4(1 − <tspan font-style="italic">p</tspan>)</text>
+    </g>
+    <!-- x = 65 + 900p. y = 405 - 75 times expected cost. -->
+    <rect x="65" y="55" width="720" height="350" fill="#f0f8f7"/>
+    <rect x="785" y="55" width="180" height="350" fill="#fcf4ef"/>
+    <rect x="65" y="55" width="720" height="46" fill="#d6eeea"/>
+    <rect x="785" y="55" width="180" height="46" fill="#f7dfd0"/>
+    <g text-anchor="middle" font-size="24" font-weight="bold">
+      <text x="425" y="86" fill="#006963">Deliver to inbox</text>
+      <text x="875" y="86" fill="#a44421">Quarantine</text>
+    </g>
+    <g fill="none">
+      <path d="M65 105H965 M65 180H965 M65 255H965 M65 330H965 M245 105V405 M425 105V405 M605 105V405 M965 105V405" stroke="#cfdee1" stroke-width="1.8"/>
+      <path d="M65 105V405H965 M65 405v8 M245 405v8 M425 405v8 M605 405v8 M785 405v8 M965 405v8" stroke="#142e45" stroke-width="2.2"/>
+      <path d="M785 55V405" stroke="#142e45" stroke-width="2.5" stroke-dasharray="8 6"/>
+    </g>
+    <g text-anchor="end">
+      <text x="48" y="113">4</text>
+      <text x="48" y="188">3</text>
+      <text x="48" y="263">2</text>
+      <text x="48" y="338">1</text>
+      <text x="48" y="413">0</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="65" y="441">0</text>
+      <text x="245" y="441">0.20</text>
+      <text x="425" y="441">0.40</text>
+      <text x="605" y="441">0.60</text>
+      <text x="785" y="441" font-weight="bold">0.80</text>
+      <text x="965" y="441">1</text>
+      <text x="515" y="485" font-size="25" font-weight="bold">Probability of spam <tspan font-style="italic">p</tspan></text>
+    </g>
+    <g fill="none" stroke-width="5.5">
+      <path id="inbox" d="M65 405L965 330" stroke="#006963"/>
+      <path id="quarantine" d="M65 105L965 405" stroke="#a44421" stroke-dasharray="16 8"/>
+    </g>
+    <circle id="tie" cx="785" cy="345" r="10" fill="#142e45" stroke="#ffffff" stroke-width="3"/>
+    <rect x="467" y="125" width="292" height="99" rx="10" fill="#ffffff" stroke="#b2c4d0" stroke-width="1.6"/>
+    <g text-anchor="middle">
+      <text x="613" y="154" font-weight="bold">At <tspan font-style="italic">p</tspan> = 0.80</text>
+      <text x="613" y="183">Both costs are 0.80 units.</text>
+      <text x="613" y="211">Quarantine on a tie.</text>
+    </g>
+    <path d="M711 224L775 329" fill="none" stroke="#142e45" stroke-width="2.6"/>
+    <path d="M765 326L776 319L778 334Z" fill="#142e45"/>
+  </g>
+</svg>

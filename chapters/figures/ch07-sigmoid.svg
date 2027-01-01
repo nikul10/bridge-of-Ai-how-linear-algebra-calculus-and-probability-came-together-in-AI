@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title description">
+  <title id="title">The sigmoid converts a logit into a probability of spam</title>
+  <desc id="description">As the logit z increases from minus five to five, the probability p rises in an S shape from near zero to near one. At minus the natural logarithm of three, zero, and the natural logarithm of three, the probabilities are one quarter, one half, and three quarters.</desc>
+  <rect width="1000" height="500" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif">
+    <text x="6" y="33" text-anchor="start" font-size="25" fill="#142e45" font-weight="bold">Predicted spam probability p</text>
+    <path d="M596 25H644" stroke="#006963" stroke-width="4.7" fill="none"/>
+    <text x="659" y="33" text-anchor="start" font-size="23" fill="#006963" font-weight="bold">Sigmoid</text>
+    <text x="964" y="33" text-anchor="end" font-size="23" fill="#142e45" font-weight="bold">ln 3 ≈ 1.099</text>
+    <text x="76" y="414" text-anchor="end" font-size="22" fill="#142e45">0</text>
+    <path d="M95 319H965" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="76" y="327" text-anchor="end" font-size="22" fill="#142e45">0.25</text>
+    <path d="M95 232H965" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="76" y="240" text-anchor="end" font-size="22" fill="#142e45">0.50</text>
+    <path d="M95 145H965" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="76" y="153" text-anchor="end" font-size="22" fill="#142e45">0.75</text>
+    <path d="M95 58H965" stroke="#d6e0e5" stroke-width="1.5" fill="none"/>
+    <text x="76" y="66" text-anchor="end" font-size="22" fill="#142e45">1</text>
+    <path d="M95 58V406H965" stroke="#142e45" stroke-width="2" fill="none"/>
+    <path d="M95 406v7" stroke="#142e45" stroke-width="2" fill="none"/>
+    <text x="95" y="441" text-anchor="middle" font-size="22" fill="#142e45">−5</text>
+    <path d="M182 406v7" stroke="#142e45" stroke-width="2" fill="none"/>
+    <text x="182" y="441" text-anchor="middle" font-size="22" fill="#142e45">−4</text>
+    <path d="M269 406v7" stroke="#142e45" stroke-width="2" fill="none"/>
+    <text x="269" y="441" text-anchor="middle" font-size="22" fill="#142e45">−3</text>
+    <path d="M356 406v7" stroke="#142e45" stroke-width="2" fill="none"/>
+    <text x="356" y="441" text-anchor="middle" font-size="22" fill="#142e45">−2</text>
+    <path d="M434.421 406v7" stroke="#142e45" stroke-width="2" fill="none"/>
+    <text x="434.421" y="441" text-anchor="middle" font-size="22" fill="#142e45" font-weight="bold">−ln 3</text>
+    <path d="M530 406v7" stroke="#142e45" stroke-width="2" fill="none"/>
+    <text x="530" y="441" text-anchor="middle" font-size="22" fill="#142e45" font-weight="bold">0</text>
+    <path d="M625.579 406v7" stroke="#142e45" stroke-width="2" fill="none"/>
+    <text x="625.579" y="441" text-anchor="middle" font-size="22" fill="#142e45" font-weight="bold">ln 3</text>
+    <path d="M704 406v7" stroke="#142e45" stroke-width="2" fill="none"/>
+    <text x="704" y="441" text-anchor="middle" font-size="22" fill="#142e45">2</text>
+    <path d="M791 406v7" stroke="#142e45" stroke-width="2" fill="none"/>
+    <text x="791" y="441" text-anchor="middle" font-size="22" fill="#142e45">3</text>
+    <path d="M878 406v7" stroke="#142e45" stroke-width="2" fill="none"/>
+    <text x="878" y="441" text-anchor="middle" font-size="22" fill="#142e45">4</text>
+    <path d="M965 406v7" stroke="#142e45" stroke-width="2" fill="none"/>
+    <text x="965" y="441" text-anchor="middle" font-size="22" fill="#142e45">5</text>
+    <text x="530" y="486" text-anchor="middle" font-size="25" fill="#142e45" font-weight="bold">Logit z</text>
+    <!-- x = 530 + 87z. y = 406 - 348p. -->
+    <path d="M95 319H434.421V406" stroke="#93543a" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+    <path d="M95 232H530V406" stroke="#93543a" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+    <path d="M95 145H625.579V406" stroke="#93543a" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+    <path d="M95.000 403.671
+      C102.250 403.478 109.500 403.262 116.750 403.015
+      C124.000 402.768 131.250 402.492 138.500 402.177
+      C145.750 401.861 153.000 401.508 160.250 401.106
+      C167.500 400.704 174.750 400.253 182.000 399.741
+      C189.250 399.229 196.500 398.655 203.750 398.004
+      C211.000 397.353 218.250 396.624 225.500 395.799
+      C232.750 394.974 240.000 394.052 247.250 393.010
+      C254.500 391.968 261.750 390.806 269.000 389.496
+      C276.250 388.186 283.500 386.728 290.750 385.090
+      C298.000 383.452 305.250 381.634 312.500 379.601
+      C319.750 377.568 327.000 375.320 334.250 372.818
+      C341.500 370.317 348.750 367.562 356.000 364.517
+      C363.250 361.473 370.500 358.137 377.750 354.480
+      C385.000 350.822 392.250 346.841 399.500 342.516
+      C406.750 338.191 414.000 333.520 421.250 328.500
+      C428.500 323.480 435.750 318.110 443.000 312.408
+      C450.250 306.707 457.500 300.673 464.750 294.354
+      C472.000 288.035 479.250 281.431 486.500 274.616
+      C493.750 267.801 501.000 260.775 508.250 253.637
+      C515.500 246.500 522.750 239.250 530.000 232.000
+      C537.250 224.750 544.500 217.500 551.750 210.363
+      C559.000 203.225 566.250 196.199 573.500 189.384
+      C580.750 182.569 588.000 175.965 595.250 169.646
+      C602.500 163.327 609.750 157.293 617.000 151.592
+      C624.250 145.890 631.500 140.520 638.750 135.500
+      C646.000 130.480 653.250 125.809 660.500 121.484
+      C667.750 117.159 675.000 113.178 682.250 109.520
+      C689.500 105.863 696.750 102.527 704.000 99.483
+      C711.250 96.438 718.500 93.683 725.750 91.182
+      C733.000 88.680 740.250 86.432 747.500 84.399
+      C754.750 82.366 762.000 80.548 769.250 78.910
+      C776.500 77.272 783.750 75.814 791.000 74.504
+      C798.250 73.194 805.500 72.032 812.750 70.990
+      C820.000 69.948 827.250 69.026 834.500 68.201
+      C841.750 67.376 849.000 66.647 856.250 65.996
+      C863.500 65.345 870.750 64.771 878.000 64.259
+      C885.250 63.747 892.500 63.296 899.750 62.894
+      C907.000 62.492 914.250 62.139 921.500 61.823
+      C928.750 61.508 936.000 61.232 943.250 60.985
+      C950.500 60.738 957.750 60.522 965.000 60.329" stroke="#006963" stroke-width="4.7" fill="none"/>
+    <circle cx="434.421" cy="319" r="9.5" fill="#a44421" stroke="#ffffff" stroke-width="2.3"/>
+    <circle cx="530" cy="232" r="9.5" fill="#a44421" stroke="#ffffff" stroke-width="2.3"/>
+    <circle cx="625.579" cy="145" r="9.5" fill="#a44421" stroke="#ffffff" stroke-width="2.3"/>
+  </g>
+</svg>
