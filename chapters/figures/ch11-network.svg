@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title description">
+  <title id="title">Two hidden units detect disagreement</title>
+  <desc id="description">The input x₁ has weight +1 into hidden unit h₁ and −1 into h₂. The input x₂ has weight −1 into h₁ and +1 into h₂. Both hidden biases are zero. Each ReLU keeps only positive differences. The output score adds h₁ and h₂ with weight +1 each and bias −0.5. The prediction is 1 for a score of zero or above, and 0 otherwise.</desc>
+  <rect width="1000" height="490" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="24" text-anchor="middle" fill="#142e45">
+    <rect x="8" y="7" width="160" height="59" fill="#ecf1f4"/>
+    <text x="88" y="46" font-size="27" fill="#142e45" font-weight="bold">Inputs</text>
+    <rect x="292" y="7" width="348" height="59" fill="#e4f3f1"/>
+    <text x="466" y="46" font-size="27" fill="#142e45" font-weight="bold">Hidden layer</text>
+    <rect x="762" y="7" width="230" height="59" fill="#ecf1f4"/>
+    <text x="877" y="46" font-size="27" fill="#142e45" font-weight="bold">Output</text>
+    <circle cx="88" cy="162" r="43" fill="#ecf1f4" stroke="#142e45" stroke-width="3"/>
+    <circle cx="88" cy="377" r="43" fill="#ecf1f4" stroke="#142e45" stroke-width="3"/>
+    <text x="88" y="172" font-size="33" fill="#142e45" font-weight="bold">x₁</text>
+    <text x="88" y="387" font-size="33" fill="#142e45" font-weight="bold">x₂</text>
+    <rect x="310" y="97" width="313" height="130" fill="#e4f3f1" stroke="#006963" stroke-width="2.5" rx="7"/>
+    <text x="466" y="155" font-size="28" fill="#006963" font-weight="bold">h₁ = ReLU(x₁ − x₂)</text>
+    <text x="466" y="196" font-size="25">Bias = 0</text>
+    <rect x="310" y="312" width="313" height="130" fill="#e4f3f1" stroke="#006963" stroke-width="2.5" rx="7"/>
+    <text x="466" y="370" font-size="28" fill="#006963" font-weight="bold">h₂ = ReLU(x₂ − x₁)</text>
+    <text x="466" y="411" font-size="25">Bias = 0</text>
+    <rect x="762" y="159" width="228" height="221" fill="#ecf1f4" stroke="#142e45" stroke-width="2.5" rx="7"/>
+    <text x="876" y="202" font-size="26" fill="#142e45" font-weight="bold">s = h₁ + h₂ − 0.5</text>
+    <text x="876" y="239" font-size="25" fill="#142e45">Bias = −0.5</text>
+    <path d="M787 262H965" fill="none" stroke="#b3c8cd" stroke-width="2"/>
+    <text x="876" y="304" font-size="26" fill="#006963" font-weight="bold">1 if s ≥ 0</text>
+    <text x="876" y="348" font-size="26" fill="#a44421" font-weight="bold">0 if s &lt; 0</text>
+    <path d="M132 162H288" fill="none" stroke="#006963" stroke-width="5"/>
+    <path d="M284 152L305 162L284 172Z" fill="#006963" stroke="none" stroke-width="0"/>
+    <text x="218" y="146" font-size="26" fill="#006963" font-weight="bold">+1</text>
+    <path d="M132 377H288" fill="none" stroke="#006963" stroke-width="5"/>
+    <path d="M284 367L305 377L284 387Z" fill="#006963" stroke="none" stroke-width="0"/>
+    <text x="218" y="413" font-size="26" fill="#006963" font-weight="bold">+1</text>
+    <path d="M120 194L283 331" fill="none" stroke="#a44421" stroke-width="4.5" stroke-dasharray="14 7"/>
+    <path d="M271 321L290 337" fill="none" stroke="#a44421" stroke-width="4.5"/>
+    <path d="M278 340L304 348L291 324Z" fill="#a44421" stroke="none" stroke-width="0"/>
+    <path d="M120 345L283 208" fill="none" stroke="#ffffff" stroke-width="13"/>
+    <path d="M120 345L283 208" fill="none" stroke="#a44421" stroke-width="4.5" stroke-dasharray="14 7"/>
+    <path d="M271 218L290 202" fill="none" stroke="#a44421" stroke-width="4.5"/>
+    <path d="M278 199L304 191L291 215Z" fill="#a44421" stroke="none" stroke-width="0"/>
+    <text x="230" y="216" font-size="26" fill="#a44421" font-weight="bold">−1</text>
+    <text x="230" y="342" font-size="26" fill="#a44421" font-weight="bold">−1</text>
+    <path d="M625 162L739 211 M625 377L739 328" fill="none" stroke="#006963" stroke-width="4.8"/>
+    <path d="M739 200L757 219L731 219Z M739 339L757 320L731 320Z" fill="#006963" stroke="none" stroke-width="0"/>
+    <text x="697" y="168" font-size="26" fill="#006963" font-weight="bold">+1</text>
+    <text x="697" y="390" font-size="26" fill="#006963" font-weight="bold">+1</text>
+  </g>
+</svg>

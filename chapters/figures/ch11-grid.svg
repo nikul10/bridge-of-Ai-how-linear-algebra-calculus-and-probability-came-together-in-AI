@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="596" viewBox="0 0 1000 596" role="img" aria-labelledby="title description">
+  <title id="title">Two detectors make different errors on the same sensor grid</title>
+  <desc id="description">Each matrix shows the 81 pairs of sensor values from 0 to 1 in steps of one eighth. The first reading increases to the right and the second upward. The left grid shows the 40 true alerts as circles and the 41 quiet pairs as squares. An alert requires exactly one reading at or above 0.5. The middle and right grids use triangles for false alarms, crosses for misses and blank cells for correct decisions. The gap rule gives 2 false alarms and 12 misses. The sum rule gives 21 false alarms and no misses.</desc>
+  <rect width="1000" height="596" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="24" text-anchor="middle" fill="#142e45">
+    <!-- Within each panel the cell center for (i/8, j/8) is (70 + 28i, 328 − 28j). -->
+    <g transform="translate(0 0)">
+      <rect x="8" y="7" width="317" height="58" fill="#e4f3f1"/>
+      <text x="166" y="45" font-size="27" fill="#142e45" font-weight="bold">True labels</text>
+      <path d="M56 90V342 M56 90H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M84 90V342 M56 118H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M112 90V342 M56 146H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M140 90V342 M56 174H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M168 90V342 M56 202H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M196 90V342 M56 230H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M224 90V342 M56 258H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M252 90V342 M56 286H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M280 90V342 M56 314H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M308 90V342 M56 342H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M56 90H308V342H56Z" fill="none" stroke="#8fa7af" stroke-width="2"/>
+      <path d="M70 342v8 M56 328h-8" fill="none" stroke="#142e45" stroke-width="2.1"/>
+      <text x="70" y="376" font-size="23">0</text>
+      <text x="40" y="336" font-size="23" text-anchor="end">0</text>
+      <path d="M182 342v8 M56 216h-8" fill="none" stroke="#142e45" stroke-width="2.1"/>
+      <text x="182" y="376" font-size="23">0.5</text>
+      <text x="40" y="224" font-size="23" text-anchor="end">0.5</text>
+      <path d="M294 342v8 M56 104h-8" fill="none" stroke="#142e45" stroke-width="2.1"/>
+      <text x="294" y="376" font-size="23">1</text>
+      <text x="40" y="112" font-size="23" text-anchor="end">1</text>
+      <text x="25" y="169" font-size="27" fill="#142e45" font-weight="bold">x₂</text>
+      <text x="237" y="376" font-size="27" fill="#142e45" font-weight="bold">x₁</text>
+      <circle cx="70" cy="104" r="9.5" fill="#006963"/>
+      <circle cx="98" cy="104" r="9.5" fill="#006963"/>
+      <circle cx="126" cy="104" r="9.5" fill="#006963"/>
+      <circle cx="154" cy="104" r="9.5" fill="#006963"/>
+      <rect x="175" y="97" width="14" height="14" fill="#a44421"/>
+      <rect x="203" y="97" width="14" height="14" fill="#a44421"/>
+      <rect x="231" y="97" width="14" height="14" fill="#a44421"/>
+      <rect x="259" y="97" width="14" height="14" fill="#a44421"/>
+      <rect x="287" y="97" width="14" height="14" fill="#a44421"/>
+      <circle cx="70" cy="132" r="9.5" fill="#006963"/>
+      <circle cx="98" cy="132" r="9.5" fill="#006963"/>
+      <circle cx="126" cy="132" r="9.5" fill="#006963"/>
+      <circle cx="154" cy="132" r="9.5" fill="#006963"/>
+      <rect x="175" y="125" width="14" height="14" fill="#a44421"/>
+      <rect x="203" y="125" width="14" height="14" fill="#a44421"/>
+      <rect x="231" y="125" width="14" height="14" fill="#a44421"/>
+      <rect x="259" y="125" width="14" height="14" fill="#a44421"/>
+      <rect x="287" y="125" width="14" height="14" fill="#a44421"/>
+      <circle cx="70" cy="160" r="9.5" fill="#006963"/>
+      <circle cx="98" cy="160" r="9.5" fill="#006963"/>
+      <circle cx="126" cy="160" r="9.5" fill="#006963"/>
+      <circle cx="154" cy="160" r="9.5" fill="#006963"/>
+      <rect x="175" y="153" width="14" height="14" fill="#a44421"/>
+      <rect x="203" y="153" width="14" height="14" fill="#a44421"/>
+      <rect x="231" y="153" width="14" height="14" fill="#a44421"/>
+      <rect x="259" y="153" width="14" height="14" fill="#a44421"/>
+      <rect x="287" y="153" width="14" height="14" fill="#a44421"/>
+      <circle cx="70" cy="188" r="9.5" fill="#006963"/>
+      <circle cx="98" cy="188" r="9.5" fill="#006963"/>
+      <circle cx="126" cy="188" r="9.5" fill="#006963"/>
+      <circle cx="154" cy="188" r="9.5" fill="#006963"/>
+      <rect x="175" y="181" width="14" height="14" fill="#a44421"/>
+      <rect x="203" y="181" width="14" height="14" fill="#a44421"/>
+      <rect x="231" y="181" width="14" height="14" fill="#a44421"/>
+      <rect x="259" y="181" width="14" height="14" fill="#a44421"/>
+      <rect x="287" y="181" width="14" height="14" fill="#a44421"/>
+      <circle cx="70" cy="216" r="9.5" fill="#006963"/>
+      <circle cx="98" cy="216" r="9.5" fill="#006963"/>
+      <circle cx="126" cy="216" r="9.5" fill="#006963"/>
+      <circle cx="154" cy="216" r="9.5" fill="#006963"/>
+      <rect x="175" y="209" width="14" height="14" fill="#a44421"/>
+      <rect x="203" y="209" width="14" height="14" fill="#a44421"/>
+      <rect x="231" y="209" width="14" height="14" fill="#a44421"/>
+      <rect x="259" y="209" width="14" height="14" fill="#a44421"/>
+      <rect x="287" y="209" width="14" height="14" fill="#a44421"/>
+      <rect x="63" y="237" width="14" height="14" fill="#a44421"/>
+      <rect x="91" y="237" width="14" height="14" fill="#a44421"/>
+      <rect x="119" y="237" width="14" height="14" fill="#a44421"/>
+      <rect x="147" y="237" width="14" height="14" fill="#a44421"/>
+      <circle cx="182" cy="244" r="9.5" fill="#006963"/>
+      <circle cx="210" cy="244" r="9.5" fill="#006963"/>
+      <circle cx="238" cy="244" r="9.5" fill="#006963"/>
+      <circle cx="266" cy="244" r="9.5" fill="#006963"/>
+      <circle cx="294" cy="244" r="9.5" fill="#006963"/>
+      <rect x="63" y="265" width="14" height="14" fill="#a44421"/>
+      <rect x="91" y="265" width="14" height="14" fill="#a44421"/>
+      <rect x="119" y="265" width="14" height="14" fill="#a44421"/>
+      <rect x="147" y="265" width="14" height="14" fill="#a44421"/>
+      <circle cx="182" cy="272" r="9.5" fill="#006963"/>
+      <circle cx="210" cy="272" r="9.5" fill="#006963"/>
+      <circle cx="238" cy="272" r="9.5" fill="#006963"/>
+      <circle cx="266" cy="272" r="9.5" fill="#006963"/>
+      <circle cx="294" cy="272" r="9.5" fill="#006963"/>
+      <rect x="63" y="293" width="14" height="14" fill="#a44421"/>
+      <rect x="91" y="293" width="14" height="14" fill="#a44421"/>
+      <rect x="119" y="293" width="14" height="14" fill="#a44421"/>
+      <rect x="147" y="293" width="14" height="14" fill="#a44421"/>
+      <circle cx="182" cy="300" r="9.5" fill="#006963"/>
+      <circle cx="210" cy="300" r="9.5" fill="#006963"/>
+      <circle cx="238" cy="300" r="9.5" fill="#006963"/>
+      <circle cx="266" cy="300" r="9.5" fill="#006963"/>
+      <circle cx="294" cy="300" r="9.5" fill="#006963"/>
+      <rect x="63" y="321" width="14" height="14" fill="#a44421"/>
+      <rect x="91" y="321" width="14" height="14" fill="#a44421"/>
+      <rect x="119" y="321" width="14" height="14" fill="#a44421"/>
+      <rect x="147" y="321" width="14" height="14" fill="#a44421"/>
+      <circle cx="182" cy="328" r="9.5" fill="#006963"/>
+      <circle cx="210" cy="328" r="9.5" fill="#006963"/>
+      <circle cx="238" cy="328" r="9.5" fill="#006963"/>
+      <circle cx="266" cy="328" r="9.5" fill="#006963"/>
+      <circle cx="294" cy="328" r="9.5" fill="#006963"/>
+      <circle cx="81" cy="425" r="9.5" fill="#006963"/>
+      <text x="107" y="434" font-size="26" fill="#006963" font-weight="bold" text-anchor="start">40 alerts</text>
+      <rect x="74" y="463" width="14" height="14" fill="#a44421"/>
+      <text x="107" y="479" font-size="26" fill="#a44421" font-weight="bold" text-anchor="start">41 quiet</text>
+    </g>
+    <g transform="translate(333 0)">
+      <rect x="8" y="7" width="317" height="58" fill="#ecf1f4"/>
+      <text x="166" y="45" font-size="27" fill="#142e45" font-weight="bold">Gap rule errors</text>
+      <path d="M56 90V342 M56 90H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M84 90V342 M56 118H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M112 90V342 M56 146H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M140 90V342 M56 174H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M168 90V342 M56 202H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M196 90V342 M56 230H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M224 90V342 M56 258H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M252 90V342 M56 286H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M280 90V342 M56 314H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M308 90V342 M56 342H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M56 90H308V342H56Z" fill="none" stroke="#8fa7af" stroke-width="2"/>
+      <path d="M70 342v8 M56 328h-8" fill="none" stroke="#142e45" stroke-width="2.1"/>
+      <text x="70" y="376" font-size="23">0</text>
+      <text x="40" y="336" font-size="23" text-anchor="end">0</text>
+      <path d="M182 342v8 M56 216h-8" fill="none" stroke="#142e45" stroke-width="2.1"/>
+      <text x="182" y="376" font-size="23">0.5</text>
+      <text x="40" y="224" font-size="23" text-anchor="end">0.5</text>
+      <path d="M294 342v8 M56 104h-8" fill="none" stroke="#142e45" stroke-width="2.1"/>
+      <text x="294" y="376" font-size="23">1</text>
+      <text x="40" y="112" font-size="23" text-anchor="end">1</text>
+      <text x="25" y="169" font-size="27" fill="#142e45" font-weight="bold">x₂</text>
+      <text x="237" y="376" font-size="27" fill="#142e45" font-weight="bold">x₁</text>
+      <path d="M182 93l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M147 153l14 14 M161 153l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M119 181l14 14 M133 181l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M147 181l14 14 M161 181l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M91 209l14 14 M105 209l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M119 209l14 14 M133 209l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M147 209l14 14 M161 209l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M294 205l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M175 237l14 14 M189 237l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M203 237l14 14 M217 237l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M231 237l14 14 M245 237l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M175 265l14 14 M189 265l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M203 265l14 14 M217 265l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M175 293l14 14 M189 293l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M54 414l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <text x="80" y="434" font-size="26" fill="#a44421" font-weight="bold" text-anchor="start">2 false alarms</text>
+      <path d="M47 463l14 14 M61 463l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <text x="80" y="479" font-size="26" fill="#142e45" font-weight="bold" text-anchor="start">12 misses</text>
+    </g>
+    <g transform="translate(666 0)">
+      <rect x="8" y="7" width="317" height="58" fill="#ecf1f4"/>
+      <text x="166" y="45" font-size="27" fill="#142e45" font-weight="bold">Sum rule errors</text>
+      <path d="M56 90V342 M56 90H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M84 90V342 M56 118H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M112 90V342 M56 146H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M140 90V342 M56 174H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M168 90V342 M56 202H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M196 90V342 M56 230H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M224 90V342 M56 258H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M252 90V342 M56 286H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M280 90V342 M56 314H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M308 90V342 M56 342H308" fill="none" stroke="#cbdada" stroke-width="1.6"/>
+      <path d="M56 90H308V342H56Z" fill="none" stroke="#8fa7af" stroke-width="2"/>
+      <path d="M70 342v8 M56 328h-8" fill="none" stroke="#142e45" stroke-width="2.1"/>
+      <text x="70" y="376" font-size="23">0</text>
+      <text x="40" y="336" font-size="23" text-anchor="end">0</text>
+      <path d="M182 342v8 M56 216h-8" fill="none" stroke="#142e45" stroke-width="2.1"/>
+      <text x="182" y="376" font-size="23">0.5</text>
+      <text x="40" y="224" font-size="23" text-anchor="end">0.5</text>
+      <path d="M294 342v8 M56 104h-8" fill="none" stroke="#142e45" stroke-width="2.1"/>
+      <text x="294" y="376" font-size="23">1</text>
+      <text x="40" y="112" font-size="23" text-anchor="end">1</text>
+      <text x="25" y="169" font-size="27" fill="#142e45" font-weight="bold">x₂</text>
+      <text x="237" y="376" font-size="27" fill="#142e45" font-weight="bold">x₁</text>
+      <path d="M182 93l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M182 121l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M210 121l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M182 149l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M210 149l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M238 149l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M182 177l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M210 177l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M238 177l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M266 177l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M182 205l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M210 205l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M238 205l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M266 205l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M294 205l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M98 233l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M126 233l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M154 233l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M126 261l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M154 261l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M154 289l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <path d="M54 414l11 20h-22Z" fill="#a44421" stroke="none" stroke-width="0"/>
+      <text x="80" y="434" font-size="26" fill="#a44421" font-weight="bold" text-anchor="start">21 false alarms</text>
+      <path d="M47 463l14 14 M61 463l-14 14" fill="none" stroke="#142e45" stroke-width="4.5" stroke-linecap="round"/>
+      <text x="80" y="479" font-size="26" fill="#142e45" font-weight="bold" text-anchor="start">0 misses</text>
+    </g>
+    <path d="M8 502H991" fill="none" stroke="#cfdee1" stroke-width="2"/>
+    <text x="500" y="540" font-size="25">Each axis runs from 0 to 1 in steps of 1/8.</text>
+    <text x="500" y="576" font-size="25">A blank cell in either error grid means a correct decision.</text>
+  </g>
+</svg>
