@@ -27,7 +27,7 @@
 | Chapter | Topic | Learning goal |
 |:--:|:--|:--|
 | 11 | [The Perceptron and the Multilayer Perceptron (MLP)](chapters/11-the-perceptron-and-the-multilayer-perceptron.md) · [PDF](chapters/11-the-perceptron-and-the-multilayer-perceptron.pdf) | Build a network that detects when exactly one of two inputs is on, then prove why one unit fails. |
-| 12 | Activation Functions and Gates — ReLU, GELU, and SwiGLU | Plot how each function transforms its inputs and calculate how it affects learning. |
+| 12 | [Activation Functions and Gates — ReLU, GELU, and SwiGLU](chapters/12-activation-functions-and-gates-relu-gelu-and-swiglu.md) · [PDF](chapters/12-activation-functions-and-gates-relu-gelu-and-swiglu.pdf) | Plot how each function transforms its inputs and calculate how it affects learning. |
 | 13 | Backpropagation from Scratch | Trace an error backward through two layers and check each derivative numerically. |
 | 14 | Initialization and Normalization | Measure how starting weights and normalization affect signals as they pass through many layers. |
 

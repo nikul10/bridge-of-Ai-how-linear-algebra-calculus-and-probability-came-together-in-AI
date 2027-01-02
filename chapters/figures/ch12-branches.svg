@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="478" viewBox="0 0 1000 478" role="img" aria-labelledby="title description">
+  <title id="title">Two projections feed a SwiGLU layer</title>
+  <desc id="description">The same input row x produces gate input a = x W_g and value b = x W_v. Only the gate input passes through SiLU. Each entry of SiLU(a) multiplies its matching entry of b to make z. A final matrix W_o maps z to output y. No bias is used.</desc>
+  <rect width="1000" height="478" fill="#ffffff"/>
+  <g font-family="Liberation Sans, sans-serif" font-size="24" text-anchor="middle" fill="#142e45">
+    <circle cx="59" cy="182" r="43" fill="#ecf1f4" stroke="#142e45" stroke-width="3"/>
+    <text x="59" y="194" font-size="36" fill="#142e45" text-anchor="middle" font-weight="bold">x</text>
+    <text x="59" y="272" font-size="25" fill="#142e45" text-anchor="middle" font-weight="bold">Input</text>
+    <path d="M102 182H140" fill="none" stroke="#142e45" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M140 182V85H184" fill="none" stroke="#006963" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M140 182V279H184" fill="none" stroke="#a44421" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="140" cy="182" r="7" fill="#142e45" stroke="none" stroke-width="0"/>
+    <path d="M180 74L201 85L180 96Z" fill="#006963" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <path d="M180 268L201 279L180 290Z" fill="#a44421" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <rect x="205" y="15" width="242" height="140" fill="#e4f3f1" stroke="#006963" stroke-width="2.5" rx="9"/>
+    <text x="326" y="57" font-size="26" fill="#006963" text-anchor="middle" font-weight="bold">Gate input</text>
+    <text x="326" y="108" font-size="32" fill="#006963" text-anchor="middle" font-weight="bold">a = xW<tspan dy="8" font-size="20">g</tspan><tspan dy="-8"> </tspan></text>
+    <rect x="205" y="209" width="242" height="140" fill="#fcf1ec" stroke="#a44421" stroke-width="2.5" rx="9"/>
+    <text x="326" y="252" font-size="26" fill="#a44421" text-anchor="middle" font-weight="bold">Value</text>
+    <text x="326" y="302" font-size="32" fill="#a44421" text-anchor="middle" font-weight="bold">b = xW<tspan dy="8" font-size="20">v</tspan><tspan dy="-8"> </tspan></text>
+    <path d="M447 85H624V131" fill="none" stroke="#006963" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M613 128L624 148L635 128Z" fill="#006963" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <path d="M447 279H624V233" fill="none" stroke="#a44421" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M613 236L624 216L635 236Z" fill="#a44421" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <text x="532" y="65" font-size="28" fill="#006963" text-anchor="middle" font-weight="bold">SiLU(a)</text>
+    <text x="532" y="261" font-size="30" fill="#a44421" text-anchor="middle" font-weight="bold">b</text>
+    <circle cx="624" cy="182" r="29" fill="#ffffff" stroke="#142e45" stroke-width="3.5"/>
+    <text x="624" y="195" font-size="44" fill="#142e45" text-anchor="middle" font-weight="bold">×</text>
+    <path d="M655 182H755" fill="none" stroke="#142e45" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M752 171L773 182L752 193Z" fill="#142e45" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <text x="710" y="163" font-size="32" fill="#142e45" text-anchor="middle" font-weight="bold">z</text>
+    <rect x="778" y="110" width="209" height="144" fill="#ecf1f4" stroke="#142e45" stroke-width="2.5" rx="9"/>
+    <text x="882" y="154" font-size="26" fill="#142e45" text-anchor="middle" font-weight="bold">Output</text>
+    <text x="882" y="206" font-size="32" fill="#142e45" text-anchor="middle" font-weight="bold">y = zW<tspan dy="8" font-size="20">o</tspan><tspan dy="-8"> </tspan></text>
+    <path d="M9 374H991" fill="none" stroke="#cfdee1" stroke-width="2" stroke-linejoin="round"/>
+    <text x="500" y="412" font-size="26" fill="#142e45" text-anchor="middle" font-weight="bold">Multiply matching entries to form z</text>
+    <text x="245" y="457" font-size="28" fill="#142e45" text-anchor="middle">z₁ = SiLU(a₁) × b₁</text>
+    <text x="755" y="457" font-size="28" fill="#142e45" text-anchor="middle">z₂ = SiLU(a₂) × b₂</text>
+  </g>
+</svg>
